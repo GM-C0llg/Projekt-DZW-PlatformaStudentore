@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="sq">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Community Hub</title>
+  </head>
+  <body>
+    <header class="header" id="header">
+      <div id="logo">CampusLoop</div>
+
+      <nav id="navigate">
+        <a href="index.html#home">Kryefaqja</a>
+        <a href="index.html#sherbimet">Shërbimet</a>
+        <a href="index.html#kontakti">Na kontakto</a>
+        <a href="communityhub.html">Komuniteti Studentor</a>
+        <a href="digLibrary.html">Libraria dixhitale</a>
+
+        <div id="authLinks">
+          <a href="login.html">Kyçu</a>
+          <a href="register.html">Regjistrohu</a>
+        </div>
+
+        <div id="profile" hidden>
+          <a href="#" id="workspaceLink" aria-label="myProfile">&#128100;</a>
+          <button type="button" id="logOut">Dil</button>
+        </div>
+      </nav>
+    </header>
+
+      <main class="community">
+        <section id="mainhead">
+          <h1 id="titleComunity">Komuniteti Studentor</h1>
+          <p id="desc1">
+            Eksploro dhe hulumto çështje të ndryshme në lidhje me mësime.
+          </p>
+        </section>
+        <aside class="sidebarComunity">
+          <nav div="filters">
+            <ul>
+              <li><a href="#discussions">Të gjitha diskutimet</a></li>
+              <li><a href="#recent">Diskutimet e fundit</a></li>
+              <li><a href="#popualr">Më të pëlqyerat</a></li>
+              <li><a href="#unanswered">Pyetje pa përgjigje</a></li>
+            </ul>
+          </nav>
+
+          <h3>Lëndët</h3>
+          <ul>
+            <li>Shkenca Kompjuterike 2</li>
+            <li>Hyrje në Algoritme</li>
+            <li>Dizajnimi dhe Zhvillimi i Webit</li>
+            <li>Sistemet e Bazës të Dhënave</li>
+          </ul>
+
+          <h3>Qasje të drejtpërdrejtë</h3>
+          <a href="digLibrary.html">Libraria Dixhitale</a>
+        </aside>
+
+        <section class="discussionFeed">
+          <h2>Diskutimet e fundit</h2>
+          
+          <div class="dToolbar">
+            <div class="dFilters">
+              <label for="sort">Rendit sipas: </label>
+              <select id="sort" name="sort">
+                <option value="recent">Më të reja</option>
+                <option value="popular">Më të pëlqyerat</option>
+                <option value="unanswered">Pa përgjigje</option>
+              </select>
+
+              <label for="course">Lënda: </label>
+              <option value="all">Të gjitha lëndët</option>
+              <option value="cs2">Shkenca Kompjuterike 2</option>
+              <option value="algo">Hyrje në Algoritme</option>
+              <option value="design">Dizajni dhe Zhvillim i Webit</option>
+              <option value="net">Rrejta Kompjuterike dhe Komunikimi</option>
+              <option value="database">Sistemi i Bazës së të Dhënave</option>
+              <option value="math">Struktura Diskrete</option>
+            </div>
+
+            <div class="dActions">
+              <button type="button" id="listView" aria-label="Lists">&#9638;</button>
+
+              <button type="button" id="createPost">+ Krijo postim</button>
+            </div>
+          </div>
+          <article class="postCard">
+            <h3>
+              Si mund t'i kuptojmë më mirë klasat e brendshme dhe ato statike të
+              brendshme?
+            </h3>
+            <p>
+              Po më ngatërrohen termet dhe nuk po e kuptojë dot përdorimin e
+              klasave si anëtarë të brendshëm...
+            </p>
+            <p class="postInfo">Shkenca Kompjuterike 2 | 5 komente</p>
+          </article>
+
+          <article class="postCard">
+            <h3>Si llogaritet kompleksiteti kohor?</h3>
+            <p>A mund të ma shpjegojë dikush se kur kemi O(n) dhe O(NlogN)?</p>
+            <p class="postInfo">Hyrje në Algoritmet | 3 komente </p>
+          </article>
+
+          <article class="postCard">
+            <h3>Kur duhet përdor Flexbox?</h3>
+            <p>Pse t'i përdori vetitë e Box-it kur drejtpërdrejtë mund t'i përdor vetitë e Flexbox-it?</p>
+            <p class="postInfo"> Dizajni dhe Zhvillimi i Webit | 8 komente </p>
+          </article>
+        </section>
+              <footer class="footer" id="footer">
+        <div id="bottomLogo">
+          <h4>CampusLoop</h4>
+          <p>Gjithmonë për ju.</p>
+        </div>
+        <div id="bottomLinks">
+          <a href="#home">Kryefaqja</a>
+          <a href="community.html">Komuniteti</a>
+        </div>
+        <div id="devs">
+          <p>
+            Ky projekt është i realizuar nga Gerona Mahmuti & Jehona Statovci.
+          </p>
+        </div>
+      </footer>
+      </main>
+  </body>
+</html>
