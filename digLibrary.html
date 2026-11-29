@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Librari Dixhitale</title>
+</head>
+<body>
+  <header class="header" id="header">
+    <div id="logo">Campus</div>
+
+    <nav id="navigate">
+      <a href="#home">Kryefaqja</a>
+        <a href="#sherbimet">Shërbimet</a>
+        <a href="#kontakti">Na kontakto</a>
+        <a href="communityhub.html">Komuniteti Studentor</a>
+        <a href="digLibrary.html">Libraria dixhitale</a>
+
+        <div id="authLinks">
+          <a href="login.html">Kyçu</a>
+          <a href="register.html">Regjistrohu</a>
+        </div>
+
+        <div id="profile" hidden>
+          <a href="#" id="workspaceLink" aria-label="myProfile">&#128100;</a>
+          <button type="button" id="logOut">Dil</button>
+        </div>
+
+        <main class="library">
+          <section class="libraryInfo" aria-labelledby="libraryTitle">
+            <div>
+              <h1 id="libraryTitle">Libraria Dixhitale</h1>
+              <p>Gjej shënime, shpjegime dhe udhëzues nga studentët. Shlfeto materialet sipas lëndës dhe shkarko PDF-të për studim.</p>
+              <p>Ju inkurajojmë të publikoni shënimet e juaj të hulumtuar nëse janë të verifikuar nga profesorët!</p>
+            </div>
+
+            <div class="intoStat" aria-label="Numri i materialeve për demonstrim">
+              <strong>04</strong>
+              <span>Materiale</span>
+            </div>
+          </section>
+
+          <section class="searchSection" aria-label="Kërko në librari">
+            <label for="resourceSearch" class="visuallyHidden">Kërko sipas emrit, titullit apo lëndës</label>
+            <div class="searchWrapper">
+              <span class="searchSymbol" arial-hidden="true">⌕</span>
+              <input type="search" id="resourceSearch" placeholder="Kërko poliformizmin, algoritmet, ERD..." autocomplete="off">
+              <button type="button" id="clearSearch" class="clearSearch" hidden>Pastro</button>
+            </div>
+          </section>
+
+
+          <section class="libraryLayout">
+            <aside class="librarySidebar" aria-labelledby="filterTitle">
+              <div class="sidebarHeading">
+                <h2 id="filterTitle">Filtro rezultatin</h2>
+                <button type="button" class="restFilters" id="resetFilters">Rivendos</button>
+              </div>
+
+              <div class="filterField">
+                <label for="courseFilter">Lënda</label>
+                <select id="courseFilter">
+                  <option value="all">Të gjitha lëndët</option>
+                  <option value="cs2">Shkenca Kompjuterike 2</option>
+                  <option vlaue="algo">Hyrje në Algoritme</option>
+                  <option value="design">Dizajni dhe Zhvillimi i Webit</option>
+                  <option value="net">Rrjeta Kompjuterike dhe Komunikimi</option>
+                  <option value="database">Sistemi i Bazës së të Dhënave</option>
+                  <option value="math">Struktura Diskrete</option>
+                </select>
+              </div>
+
+              <div class="filterField">
+                <label for="reviewFilter">Statusi i shqyrtimit</label>
+                <select id="reviewFilter">
+                  <option id="all">Të gjitha materialet</option>
+                  <option id="reviewed">Të shqyrtuara</option>
+                  <option id="unreviewed">Të pashqyrtuara</option>
+                </select>
+              </div>
+
+                <div class="filterField">
+                    <label for="sortFilter">Rendit sipas</label>
+                    <select id="sortFilter">
+                        <option value="relevant">Më relevante</option>
+                        <option value="recent">Më të rejat</option>
+                        <option value="helpful">Më të dobishmet</option>
+                        <option value="title">Titulli A–Z</option>
+                    </select>
+                </div>
+                <div class="sidebarNote">
+                    <span aria-hidden="true">i</span>
+                    <p>Etiketat e shqyrtimit në këtë version janë vetëm demonstrative. Nuk ka ende verifikim real universitar.</p>
+                </div>
+                <a href="communityhub.html" class="communityShortcut">Ke pyetje? Vizito Komunitetin Studentor <span aria-hidden="true">→</span></a>
+            </aside>
+
+            <section class="libraryResults" aria-labelledby="resultsTitle">
+                <div class="resultsHeading">
+                    <div>
+                        <h2 id="resultsTitle">Materiale të kontribuara nga studentët</h2>
+                        <p id="resultCount" role="status">4 materiale shembull</p>
+                    </div>
+                    <button type="button" class="primaryButton" id="openUpload">+ Ngarko PDF</button>
+                </div>
+
+                <div class="resourceList" id="resourceList">
+                    <article class="resourceCard" data-resource-id="java" data-course="cs2" data-reviewed="reviewed" data-helpful="127" data-date="2026-11-20" data-title="Polimorfizmi në Java" data-keywords="polymorphism overriding java oop inheritance dynamic dispatch">
+                        <span class="pdfIcon" aria-hidden="true">PDF</span>
+                        <div class="resourceDetails">
+                            <div class="resourceTitleRow">
+                                <h3>Polimorfizmi në Java - Shpjegim praktik</h3>
+                                <span class="reviewBadge">Shqyrtuar</span>
+                            </div>
+                            <p class="resourceMeta">Shkenca Kompjuterike 2 | Student i vitit të lartë</p>
+                            <p class="resourceDescription">Polimorfizmi, metoda overriding dhe shembuj konkretë në Java.</p>
+                            <div class="resourceActions">
+                                <button type="button" class="viewPdf actionPrimary" data-pdf="pdfs/polimorfizmi_java.pdf" data-title="Polimorfizmi në Java">Shiko PDF</button>
+                                <a href="pdfs/polimorfizmi_java.pdf" download="Polimorfizmi_ne_Java.pdf" class="actionSecondary">Shkarko</a>
+                                <button type="button" class="helpfulBtn actionSecondary" aria-pressed="false"> E dobishme | <span class="helpfulNumber">127</span></button>
+                            </div>
+                        </div>
+                    </article>
+                    
+                    <article class="resourceCard" data-resource-id="stacks" data-course="algorithms" data-reviewed="reviewed" data-helpful="94" data-date="2026-11-16" data-title="Stacks dhe Queues" data-keywords="stack queue lifo fifo push pop enqueue dequeue algorithms">
+                        <span class="pdfIcon" aria-hidden="true">PDF</span>
+                        <div class="resourceDetails">
+                            <div class="resourceTitleRow">
+                                <h3>Stacks dhe Queues - Udhëzues vizual</h3>
+                                <span class="reviewBadge">Shqyrtuar</span>
+                            </div>
+                            <p class="resourceMeta">Hyrje në Algoritme | Kontribut studentor</p>
+                            <p class="resourceDescription">Shembuj të push, pop, enqueue dhe dequeue për përgatitje.</p>
+                            <div class="resourceActions">
+                                <button type="button" class="viewPdf actionPrimary" data-pdf="pdfs/stacks_queues.pdf" data-title="Stacks dhe Queues">Shiko PDF</button>
+                                <a href="pdfs/stacks_queues.pdf" download="Stacks_dhe_Queues.pdf" class="actionSecondary">Shkarko</a>
+                                <button type="button" class="helpfulBtn actionSecondary" aria-pressed="false">E dobishme | <span class="helpfulNumber">94</span></button>
+                            </div>
+                        </div>
+                    </article>
+          </section>
+          <!--Vazhdim....-->
+
+
+
+
+
+
+
+
+
+          
+      <footer class="footer" id="footer">
+        <div id="bottomLogo">
+          <h4>CampusLoop</h4>
+          <p>Gjithmonë për ju.</p>
+        </div>
+        <div id="bottomLinks">
+          <a href="index.html">Kryefaqja</a>
+          <a href="community.html">Komuniteti Studentor</a>
+          <a href="digLibrary.html"> Libraria Dixhitale </a>
+        </div>
+        <div id="devs">
+          <p>Ky projekt është i realizuar nga Gerona Mahmuti & Jehona Statovci.</p>
+        </div>
+      </footer>
+    </main>
+    </nav>
+  </header>
+</body>
+</html>
