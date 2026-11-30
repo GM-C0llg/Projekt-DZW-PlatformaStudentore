@@ -139,8 +139,110 @@
                         </div>
                     </article>
           </section>
-          <!--Vazhdim....-->
-
+        <article class="resourceCard" data-resource-id="html" data-course="web" data-reviewed="reviewed" data-helpful="82"
+          data-date="2026-11-07" data-title="HTML Forms"
+          data-keywords="html forms labels input password radio checkbox validation web design">
+          <span class="pdfIcon" aria-hidden="true">PDF</span>
+          <div class="resourceDetails">
+            <div class="resourceTitleRow">
+              <h3>HTML Forms - Labels, Inputs dhe Validimi</h3>
+              <span class="reviewBadge">Shqyrtuar (demo)</span>
+            </div>
+            <p class="resourceMeta">Dizajnimi dhe Zhvillimi i Uebit | Kontribut studentor </p>
+            <p class="resourceDescription">Si lidhen labels me inputet dhe si organizohen formularët HTML.</p>
+            <div class="resourceActions">
+              <button type="button" class="viewPdf actionPrimary" data-pdf="pdfs/html_forms.pdf" data-title="HTML Forms">Shiko
+                PDF </button>
+              <a href="pdfs/html_forms.pdf" download="HTML_Forms.pdf" class="actionSecondary">Shkarko </a>
+              <button type="button" class="helpfulBtn actionSecondary" aria-pressed="false"> E dobishme | <span
+                  class="helpfulNumber">82</span></button>
+            </div>
+          </div>
+        </article>
+        
+        <article class="resourceCard" data-resource-id="database" data-course="databases" data-reviewed="unreviewed"
+          data-helpful="35" data-date="2026-11-25" data-title="Primary dhe Foreign Keys"
+          data-keywords="sql primary key foreign key pk fk database erd relation">
+          <span class="pdfIcon" aria-hidden="true">PDF</span>
+          <div class="resourceDetails">
+            <div class="resourceTitleRow">
+              <h3>Primary dhe Foreign Keys - Shënime</h3>
+              <span class="reviewBadge unreviewed">Pa shqyrtim</span>
+            </div>
+            <p class="resourceMeta">Sistemet e Bazës së të Dhënave · Kontribut studentor · PDF shembull</p>
+            <p class="resourceDescription">Kuptimi i PK dhe FK, lidhjet ndërmjet tabelave dhe shembuj ERD.</p>
+            <div class="resourceActions">
+              <button type="button" class="viewPdf actionPrimary" data-pdf="pdfs/database_keys.pdf"
+                data-title="Primary dhe Foreign Keys">Shiko PDF ↗</button>
+              <a href="pdfs/database_keys.pdf" download="Primary_Foreign_Keys.pdf" class="actionSecondary">Shkarko ↓</a>
+              <button type="button" class="helpfulBtn actionSecondary" aria-pressed="false">♡ E dobishme · <span
+                  class="helpfulNumber">35</span></button>
+            </div>
+          </div>
+        </article>
+        </div>
+        
+        <div id="emptyState" class="emptyState" hidden>
+          <h3>Nuk u gjet asnjë material</h3>
+          <p>Provo një fjalë kyçe ose ndrysho filtrat.</p>
+          <button type="button" id="emptyReset" class="actionSecondary">Pastro filtrat</button>
+        </div>
+        </section>
+        </div>
+        </main>
+        
+        <footer class="siteFooter">
+          <div class="footerInner">
+            <div><strong>CampusLoop</strong>
+              <p>Projekt demonstrues akademik. Nuk përfaqëson partneritet real me universitete.</p>
+            </div>
+            <nav aria-label="Lidhjet në fund të faqes">
+              <a href="index.html">Kryefaqja</a>
+              <a href="communityhub.html">Komuniteti Studentor</a>
+            </nav>
+          </div>
+        </footer>
+        
+        <dialog id="pdfDialog" class="pdfDialog" aria-labelledby="pdfDialogTitle">
+          <div class="dialogHeading">
+            <h2 id="pdfDialogTitle">Shikimi i PDF-së</h2>
+            <button type="button" class="iconClose" id="closePdf" aria-label="Mbyll PDF-në">×</button>
+          </div>
+          <iframe id="pdfViewer" title="Lexues PDF" loading="lazy"></iframe>
+          <p class="dialogNote">Nëse PDF-ja nuk hapet brenda faqes, <a id="openPdfNewTab" href="#" target="_blank"
+              rel="noopener noreferrer">hape në skedë të re ↗</a>.</p>
+        </dialog>
+        
+        <dialog id="uploadDialog" class="uploadDialog" aria-labelledby="uploadDialogTitle">
+          <div class="dialogHeading">
+            <h2 id="uploadDialogTitle">Ndaj një material PDF</h2>
+            <button type="button" class="iconClose" id="closeUpload" aria-label="Mbyll formularin">×</button>
+          </div>
+          <form id="uploadForm" class="uploadForm">
+            <label for="uploadTitle">Titulli i materialit</label>
+            <input type="text" id="uploadTitle" maxlength="100" required placeholder="P.sh. Trashëgimia në Java">
+            <label for="uploadCourse">Lënda</label>
+            <select id="uploadCourse" required>
+              <option value="">Zgjidh lëndën</option>
+              <option value="cs2">Shkenca Kompjuterike 2</option>
+              <option value="algorithms">Hyrje në Algoritme</option>
+              <option value="web">Dizajnimi dhe Zhvillimi i Uebit</option>
+              <option value="databases">Sistemet e Bazës së të Dhënave</option>
+            </select>
+            <label for="uploadDescription">Përshkrim i shkurtër</label>
+            <textarea id="uploadDescription" maxlength="250" rows="3" placeholder="Çfarë përmban dokumenti?"></textarea>
+            <label for="uploadFile">Zgjidh PDF (maksimumi 10 MB)</label>
+            <input type="file" id="uploadFile" accept=".pdf,application/pdf" required>
+            <p class="uploadNotice">Kjo është vetëm një provë frontend. Dokumenti shfaqet në këtë sesion të shfletuesit; nuk
+              dërgohet në server dhe humbet kur rifreskohet faqja.</p>
+            <p id="uploadMessage" role="status" class="uploadMessage"></p>
+            <div class="uploadActions">
+              <button type="button" id="cancelUpload" class="actionSecondary">Anulo</button>
+              <button type="submit" class="primaryButton">Shto materialin</button>
+            </div>
+          </form>
+        </dialog>
+       
 
 
 
