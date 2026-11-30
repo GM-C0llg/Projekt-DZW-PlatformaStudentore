@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vendpunimi i Studentit</title>
+</head>
+<body>
+  <header class="header" id="header">
+    <div id="logo">CampusLoop</div>
+        <nav id="navigate" aria-label="Navigimi kryesor">
+            <a href="index.html#home">Kryefaqja</a>
+            <a href="index.html#sherbimet">Shërbimet</a>
+            <a href="index.html#kontakti">Na kontakto</a>
+            <a href="communityhub.html">Komuniteti Studentor</a>
+            <a href="digLibrary.html">Libraria dixhitale</a>
+
+            <div id="authLinks">
+                <a href="login.html">Kyçu</a>
+                <a href="register.html">Regjistrohu</a>
+            </div>
+
+            <div id="profile" hidden>
+                <a href="studentworkspace.html" id="workspaceLink" aria-label="myProfile">&#128100;</a>
+                <button type="button" id="logOut">Dil</button>
+            </div>
+        </nav>
+  </header>
+      <main class="studentWorkspace">
+        <section class="studentInfo" id="overview">
+            <h1>Hapësira e Studentit</h1>
+            <p>Mirë se u ktheve! Këtu mund t'i shikosh lëndët, ligjëratat, kuizet, ushtrimet kontrolluese dhe shënimet e tua.</p>
+            <p>Viti akademik 2026/2027 - Semestri 3 (shembull)</p>
+        </section>
+
+        <div class="workspaceLayout">
+            <aside class="studentSidebar">
+                <h2>Hapësira ime</h2>
+                <nav aria-label="Navigimi i hapësirës së studentit">
+                    <ul>
+                        <li><a href="#overview">Përmbledhje</a></li>
+                        <li><a href="#courses">Lëndët e mia</a></li>
+                        <li><a href="#lectures">Ligjëratat</a></li>
+                        <li><a href="#exams">Kuize dhe ushtrime kontrolluese</a></li>
+                        <li><a href="#notes">Shënimet e mia</a></li>
+                        <li><a href="#progress">Progresi im</a></li>
+                    </ul>
+                </nav>
+
+                <h3>Qasje e drejtpërdrejtë</h3>
+                <ul>
+                    <li><a href="communityhub.html">Komuniteti Studentor</a></li>
+                    <li><a href="digLibrary.html">Libraria Dixhitale</a></li>
+                    <li><a href="index.html">Kryefaqja</a></li>
+                </ul>
+            </aside>
+
+            <div class="studentContent">
+                <section class="studentSummary" aria-labelledby="summaryTitle">
+                    <h2 id="summaryTitle">Përmbledhja e studimeve</h2>
+                    <div class="summaryCards">
+                        <article class="summaryCard">
+                            <h3>Lëndët e regjistruara</h3>
+                            <p>6</p>
+                        </article>
+                        <article class="summaryCard">
+                            <h3>Kuize dhe ushtrime të disponueshme</h3>
+                            <p>7</p>
+                        </article>
+                        <article class="summaryCard">
+                            <h3>Ushtrime të përfunduara</h3>
+                            <p>0</p>
+                        </article>
+                        <article class="summaryCard">
+                            <h3>Pikët e fituara</h3>
+                            <p>0</p>
+                        </article>
+                    </div>
+                </section>
+
+                <section class="myCourses" id="courses">
+                    <h2>Lëndët e mia</h2>
+                    <p>Zgjidh një lëndë për t'i parë ligjëratat, kuizet dhe ushtrimet kontrolluese.</p>
+
+                    <div class="courseCards">
+                        <article class="courseCard">
+                            <h3>Shkenca Kompjuterike 2</h3>
+                            <p>5 ligjërata | 2 kuize dhe ushtrime kontrolluese</p>
+                            <a href="#cs2">Shiko ligjëratat</a>
+                        </article>
+                        <article class="courseCard">
+                            <h3>Struktura Diskrete</h3>
+                            <p>4 ligjërata | 1 kuiz</p>
+                            <a href="#discrete">Shiko ligjëratat</a>
+                        </article>
+                        <article class="courseCard">
+                            <h3>Hyrje në Algoritme</h3>
+                            <p>4 ligjërata | 1 ushtrim kontrollues</p>
+                            <a href="#algorithms">Shiko ligjëratat</a>
+                        </article>
+                        <article class="courseCard">
+                            <h3>Rrjeta Kompjuterike dhe Komunikimi</h3>
+                            <p>4 ligjërata | 1 kuiz</p>
+                            <a href="#networks">Shiko ligjëratat</a>
+                        </article>
+                        <article class="courseCard">
+                            <h3>Sistemet e Bazës së të Dhënave</h3>
+                            <p>3 ligjërata | 1 ushtrim kontrollues</p>
+                            <a href="#database">Shiko ligjëratat</a>
+                        </article>
+                        <article class="courseCard">
+                            <h3>Dizajn dhe Zhvillimi i Webit</h3>
+                            <p>4 ligjërata | 1 kuiz</p>
+                            <a href="#web">Shiko ligjëratat</a>
+                        </article>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+</body>
+</html>
