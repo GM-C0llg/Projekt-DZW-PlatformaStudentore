@@ -229,7 +229,168 @@
                     </table>
                 </section>
 
-                <!--Vazhdim.....-->
+                
+                <section class="practiceExams" id="exams">
+                    <h2>Kuize dhe ushtrime kontrolluese</h2>
+                    <p>Këto aktivitete përgatiten nga profesorët për vetëvlerësim dhe nuk ndikojnë në notën përfundimtare.</p>
+                    <table class="examTable">
+                        <thead>
+                            <tr>
+                                <th scope="col">Lënda</th>
+                                <th scope="col">Kuizi / Ushtrimi kontrollues</th>
+                                <th scope="col">Pyetje</th>
+                                <th scope="col">Statusi</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Shkenca Kompjuterike 2</td>
+                                <td>Klasat dhe objektet</td>
+                                <td>10</td>
+                                <td>I disponueshëm</td>
+                            </tr>
+                            <tr>
+                                <td>Shkenca Kompjuterike 2</td>
+                                <td>Trashëgimia</td>
+                                <td>10</td>
+                                <td>I disponueshëm</td>
+                            </tr>
+                            <tr>
+                                <td>Struktura Diskrete</td>
+                                <td>Logjika propozicionale</td>
+                                <td>10</td>
+                                <td>I disponueshëm</td>
+                            </tr>
+                            <tr>
+                                <td>Hyrje në Algoritme</td>
+                                <td>Stacks dhe Queues</td>
+                                <td>10</td>
+                                <td>I disponueshëm</td>
+                            </tr>
+                            <tr>
+                                <td>Rrjeta Kompjuterike dhe Komunikimi</td>
+                                <td>Adresimi IP</td>
+                                <td>10</td>
+                                <td>I disponueshëm</td>
+                            </tr>
+                            <tr>
+                                <td>Sistemet e Bazës së të Dhënave</td>
+                                <td>Çelësat primarë dhe të huaj</td>
+                                <td>10</td>
+                                <td>I disponueshëm</td>
+                            </tr>
+                            <tr>
+                                <td>Dizajn dhe Zhvillimi i Webit</td>
+                                <td>Formularët HTML</td>
+                                <td>10</td>
+                                <td>I disponueshëm</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <p>Butonat për fillimin e kuizeve, dorëzimin e përgjigjeve dhe shfaqjen e rezultateve do të shtohen me JavaScript.
+                    </p>
+                </section>
+                
+                <section class="studentNotes" id="notes">
+                    <h2>Shënimet e mia</h2>
+                    <p>Ruaj dhe organizo shënimet personale sipas lëndës dhe temës.</p>
+                    <form class="notesForm">
+                        <div class="field">
+                            <label for="noteCourse">Lënda</label>
+                            <select id="noteCourse" name="noteCourse">
+                                <option value="cs2">Shkenca Kompjuterike 2</option>
+                                <option value="discrete">Struktura Diskrete</option>
+                                <option value="algorithms">Hyrje në Algoritme</option>
+                                <option value="networks">Rrjeta Kompjuterike dhe Komunikimi</option>
+                                <option value="database">Sistemet e Bazës së të Dhënave</option>
+                                <option value="web">Dizajni dhe Zhvillimi i Webit</option>
+                            </select>
+                        </div>
+                        <div class="field">
+                            <label for="noteTitle">Titulli i shënimit</label>
+                            <input type="text" id="noteTitle" name="noteTitle" placeholder="Shkruaj titullin">
+                        </div>
+                        <div class="field">
+                            <label for="noteText">Përmbajtja e shënimit</label>
+                            <textarea id="noteText" name="noteText" rows="5" placeholder="Shkruaj shënimet e tua"></textarea>
+                        </div>
+                        <div class="field">
+                            <label for="noteFile">Ngarko dokument (opsionale)</label>
+                            <input type="file" id="noteFile" name="noteFile" accept=".pdf,.png,.jpg,.jpeg">
+                        </div>
+                        <button type="button" id="saveNote">Ruaj shënimin</button>
+                    </form>
+                    <p>Ruajtja e shënimeve do të funksionalizohet më vonë me JavaScript dhe backend.</p>
+                </section>
+                
+                <section class="studentProgress" id="progress">
+                    <h2>Progresi im</h2>
+                    <p>Këtu studenti do t'i shohë rezultatet e kuizeve dhe ushtrimeve kontrolluese, si dhe pikët e fituara.</p>
+                    <table class="progressTable">
+                        <thead>
+                            <tr>
+                                <th scope="col">Lënda</th>
+                                <th scope="col">Provat</th>
+                                <th scope="col">Rezultati më i mirë</th>
+                                <th scope="col">Pikët</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Shkenca Kompjuterike 2</td>
+                                <td>0</td>
+                                <td>Pa rezultat</td>
+                                <td>0</td>
+                            </tr>
+                            <tr>
+                                <td>Struktura Diskrete</td>
+                                <td>0</td>
+                                <td>Pa rezultat</td>
+                                <td>0</td>
+                            </tr>
+                            <tr>
+                                <td>Hyrje në Algoritme</td>
+                                <td>0</td>
+                                <td>Pa rezultat</td>
+                                <td>0</td>
+                            </tr>
+                            <tr>
+                                <td>Rrjeta Kompjuterike dhe Komunikimi</td>
+                                <td>0</td>
+                                <td>Pa rezultat</td>
+                                <td>0</td>
+                            </tr>
+                            <tr>
+                                <td>Sistemet e Bazës së të Dhënave</td>
+                                <td>0</td>
+                                <td>Pa rezultat</td>
+                                <td>0</td>
+                            </tr>
+                            <tr>
+                                <td>Dizajn dhe Zhvillimi i Webit</td>
+                                <td>0</td>
+                                <td>Pa rezultat</td>
+                                <td>0</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </section>
+                
+                <footer class="footer" id="footer">
+                    <div id="bottomLogo">
+                        <h4>CampusLoop</h4>
+                        <p>Gjithmonë për ju.</p>
+                    </div>
+                    <div id="bottomLinks">
+                        <a href="index.html">Kryefaqja</a>
+                        <a href="communityhub.html">Komuniteti Studentor</a>
+                        <a href="digLibrary.html">Libraria Dixhitale</a>
+                    </div>
+                    <div id="devs">
+                        <p>Ky projekt është i realizuar nga Gerona Mahmuti &amp; Jehona Statovci.</p>
+                    </div>
+                </footer>
+                
 
 
 
