@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vendpunimi i Profesorit</title>
+</head>
+<body>
+    <header class="header" id="header">
+        <div id="logo">CampusLoop</div>
+
+        <nav id="navigate" aria-label="Navigimi kryesor">
+            <a href="index.html#home">Kryefaqja</a>
+            <a href="index.html#sherbimet">Shërbimet</a>
+            <a href="index.html#kontakti">Na kontakto</a>
+            <a href="communityhub.html">Komuniteti Studentor</a>
+            <a href="digLibrary.html">Libraria dixhitale</a>
+
+            <div id="authLinks">
+                <a href="login.html">Kyçu</a>
+                <a href="register.html">Regjistrohu</a>
+            </div>
+
+            <div id="profile" hidden>
+                <a href="#" id="workspaceLink" aria-label="Profili im">Profili</a>
+                <button type="button" id="logOut">Dil</button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="professorWorkspace">
+        <section class="professorInfo" id="overview">
+            <h1>Hapësira e Profesorit</h1>
+            <p>Mirë se u ktheve! Këtu mund të menaxhosh lëndët dhe ligjëratat, të krijosh kuize dhe ushtrime kontrolluese dhe të shikosh rezultatet e studentëve.</p>
+            <p>Viti akademik 2026/2027 - Semestri 3 (shembull)</p>
+        </section>
+
+        <div class="workspaceLayout">
+            <aside class="professorSidebar">
+                <h2>Hapësira ime</h2>
+                <nav aria-label="Navigimi i hapësirës së profesorit">
+                    <ul>
+                        <li><a href="#overview">Përmbledhje</a></li>
+                        <li><a href="#courses">Lëndët që ligjëroj</a></li>
+                        <li><a href="#lectures">Menaxhimi i ligjëratave</a></li>
+                        <li><a href="#assessments">Kuizet dhe ushtrimet</a></li>
+                        <li><a href="#createQuiz">Krijo kuiz</a></li>
+                        <li><a href="#results">Rezultatet e studentëve</a></li>
+                    </ul>
+                </nav>
+
+                <h3>Qasje e drejtpërdrejtë</h3>
+                <ul>
+                    <li><a href="communityhub.html">Komuniteti Studentor</a></li>
+                    <li><a href="digLibrary.html">Libraria Dixhitale</a></li>
+                    <li><a href="index.html">Kryefaqja</a></li>
+                </ul>
+            </aside>
+
+            <div class="professorContent">
+                <section class="professorSummary" aria-labelledby="summaryTitle">
+                    <h2 id="summaryTitle">Përmbledhja e aktiviteteve</h2>
+                    <div class="summaryCards">
+                        <article class="summaryCard">
+                            <h3>Lëndët që ligjëroj</h3>
+                            <p>2</p>
+                        </article>
+                        <article class="summaryCard">
+                            <h3>Kuize dhe ushtrime të publikuara</h3>
+                            <p>3</p>
+                        </article>
+                        <article class="summaryCard">
+                            <h3>Provat e studentëve</h3>
+                            <p>0</p>
+                        </article>
+                        <article class="summaryCard">
+                            <h3>Pyetje në kuize</h3>
+                            <p>30</p>
+                        </article>
+                    </div>
+                </section>
+
+                <section class="professorCourses" id="courses">
+                    <h2>Lëndët që ligjëroj</h2>
+                    <p>Shfaqen vetëm lëndët që universiteti ia ka caktuar profesorit. Lëndët e mëposhtme janë shembuj për demonstrim.</p>
+
+                    <div class="courseCards">
+                        <article class="courseCard">
+                            <h3>Shkenca Kompjuterike 2</h3>
+                            <p>5 ligjërata | 2 kuize të publikuara</p>
+                            <a href="#cs2">Shiko ligjëratat</a>
+                        </article>
+                        <article class="courseCard">
+                            <h3>Hyrje në Algoritme</h3>
+                            <p>4 ligjërata | 1 ushtrim kontrollues i publikuar</p>
+                            <a href="#algorithms">Shiko ligjëratat</a>
+                        </article>
+                    </div>
+                </section>
+
+                <section class="professorLectures" id="lectures">
+                    <h2>Menaxhimi i ligjëratave</h2>
+                    <p>Nga kjo pjesë profesori do të mund të shtojë materiale dhe të krijojë aktivitete për ligjëratat e veta.</p>
+
+                    <h3 id="cs2">Shkenca Kompjuterike 2</h3>
+                    <table class="lectureTable">
+                        <thead>
+                            <tr>
+                                <th scope="col">Ligjërata</th>
+                                <th scope="col">Tema</th>
+                                <th scope="col">Kuiz / Ushtrim kontrollues</th>
+                                <th scope="col">Veprimi</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>1</td><td>Klasat dhe objektet</td><td>I publikuar</td><td><a href="#assessments">Shiko kuizin</a></td></tr>
+                            <tr><td>2</td><td>Trashëgimia</td><td>I publikuar</td><td><a href="#assessments">Shiko kuizin</a></td></tr>
+                            <tr><td>3</td><td>Polimorfizmi</td><td>Nuk është publikuar</td><td><a href="#createQuiz">Krijo kuiz</a></td></tr>
+                            <tr><td>4</td><td>Klasat abstrakte</td><td>Nuk është publikuar</td><td><a href="#createQuiz">Krijo kuiz</a></td></tr>
+                            <tr><td>5</td><td>Klasat e brendshme</td><td>Nuk është publikuar</td><td><a href="#createQuiz">Krijo kuiz</a></td></tr>
+                        </tbody>
+                    </table>
+
+                    <h3 id="algorithms">Hyrje në Algoritme</h3>
+                    <table class="lectureTable">
+                        <thead>
+                            <tr>
+                                <th scope="col">Ligjërata</th>
+                                <th scope="col">Tema</th>
+                                <th scope="col">Kuiz / Ushtrim kontrollues</th>
+                                <th scope="col">Veprimi</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>1</td><td>Hyrje në algoritme</td><td>Nuk është publikuar</td><td><a href="#createQuiz">Krijo kuiz</a></td></tr>
+                            <tr><td>2</td><td>Kompleksiteti kohor</td><td>Nuk është publikuar</td><td><a href="#createQuiz">Krijo kuiz</a></td></tr>
+                            <tr><td>3</td><td>Stacks dhe Queues</td><td>I publikuar</td><td><a href="#assessments">Shiko ushtrimin</a></td></tr>
+                            <tr><td>4</td><td>Listat e lidhura</td><td>Nuk është publikuar</td><td><a href="#createQuiz">Krijo kuiz</a></td></tr>
+                        </tbody>
+                    </table>
+                </section>
+
+                <section class="professorAssessments" id="assessments">
+                    <h2>Kuizet dhe ushtrimet kontrolluese</h2>
+                    <p>Aktivitetet e profesorit shërbejnë për vetëvlerësimin e studentëve dhe nuk ndikojnë në notën e tyre përfundimtare.</p>
+                    <table class="examTable">
+                        <thead>
+                            <tr>
+                                <th scope="col">Lënda</th>
+                                <th scope="col">Kuizi / Ushtrimi kontrollues</th>
+                                <th scope="col">Pyetje</th>
+                                <th scope="col">Statusi</th>
+                                <th scope="col">Veprimi</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>Shkenca Kompjuterike 2</td><td>Klasat dhe objektet</td><td>10</td><td>I publikuar</td><td><button type="button">Menaxho</button></td></tr>
+                            <tr><td>Shkenca Kompjuterike 2</td><td>Trashëgimia</td><td>10</td><td>I publikuar</td><td><button type="button">Menaxho</button></td></tr>
+                            <tr><td>Hyrje në Algoritme</td><td>Stacks dhe Queues</td><td>10</td><td>I publikuar</td><td><button type="button">Menaxho</button></td></tr>
+                        </tbody>
+                    </table>
+                    <p>Butonat për ndryshimin ose heqjen e kuizeve do të funksionalizohen më vonë me JavaScript dhe backend.</p>
+                </section>
+
+                <section class="createQuiz" id="createQuiz">
+                    <h2>Krijo kuiz ose ushtrim kontrollues</h2>
+                    <p>Profesori zgjedh lëndën dhe ligjëratën, pastaj përgatit pyetjet për studentët.</p>
+                    <form class="quizForm" action="#" method="post">
+                        <fieldset>
+                            <legend>Të dhënat e kuizit</legend>
+                            <div class="field">
+                                <label for="quizCourse">Lënda</label>
+                                <select id="quizCourse" name="quizCourse">
+                                    <option value="cs2">Shkenca Kompjuterike 2</option>
+                                    <option value="algorithms">Hyrje në Algoritme</option>
+                                </select>
+                            </div>
+                            <div class="field">
+                                <label for="quizLecture">Tema e ligjëratës</label>
+                                <input type="text" id="quizLecture" name="quizLecture" placeholder="P.sh. Polimorfizmi">
+                            </div>
+                            <div class="field">
+                                <label for="quizType">Lloji i aktivitetit</label>
+                                <select id="quizType" name="quizType">
+                                    <option value="quiz">Kuiz</option>
+                                    <option value="exercise">Ushtrim kontrollues</option>
+                                </select>
+                            </div>
+                            <div class="field">
+                                <label for="quizTitle">Titulli</label>
+                                <input type="text" id="quizTitle" name="quizTitle" placeholder="Shkruaj titullin e aktivitetit">
+                            </div>
+                            <div class="field">
+                                <label for="quizInstructions">Udhëzimet</label>
+                                <textarea id="quizInstructions" name="quizInstructions" rows="3" placeholder="Shkruaj udhëzime për studentët"></textarea>
+                            </div>
+                        </fieldset>
+                        <fieldset>
+                            <legend>Pyetje shembull</legend>
+                            <div class="field">
+                                <label for="questionText">Pyetja</label>
+                                <textarea id="questionText" name="questionText" rows="2" placeholder="Shkruaj pyetjen"></textarea>
+                            </div>
+                            <div class="field">
+                                <label for="answerA">Alternativa A</label>
+                                <input type="text" id="answerA" name="answerA">
+                            </div>
+                            <div class="field">
+                                <label for="answerB">Alternativa B</label>
+                                <input type="text" id="answerB" name="answerB">
+                            </div>
+                            <div class="field">
+                                <label for="answerC">Alternativa C</label>
+                                <input type="text" id="answerC" name="answerC">
+                            </div>
+                            <div class="field">
+                                <label for="answerD">Alternativa D</label>
+                                <input type="text" id="answerD" name="answerD">
+                            </div>
+                            <div class="field">
+                                <label for="correctAnswer">Përgjigjja e saktë</label>
+                                <select id="correctAnswer" name="correctAnswer">
+                                    <option value="a">A</option>
+                                    <option value="b">B</option>
+                                    <option value="c">C</option>
+                                    <option value="d">D</option>
+                                </select>
+                            </div>
+                        </fieldset>
+                        <button type="button" id="addQuestion">Shto pyetje</button>
+                        <button type="button" id="publishQuiz">Publiko kuizin</button>
+                    </form>
+                    <p>Shtimi i pyetjeve dhe publikimi i kuizeve do të funksionalizohen më vonë me JavaScript dhe backend.</p>
+                </section>
+
+                <section class="studentResults" id="results">
+                    <h2>Rezultatet e studentëve</h2>
+                    <p>Këtu profesori do të shohë numrin e provave dhe përmbledhjen e rezultateve për kuizet që ka publikuar.</p>
+                    <table class="resultsTable">
+                        <thead>
+                            <tr>
+                                <th scope="col">Lënda</th>
+                                <th scope="col">Kuizi / Ushtrimi</th>
+                                <th scope="col">Provat</th>
+                                <th scope="col">Rezultati mesatar</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>Shkenca Kompjuterike 2</td><td>Klasat dhe objektet</td><td>0</td><td>Pa rezultat</td></tr>
+                            <tr><td>Shkenca Kompjuterike 2</td><td>Trashëgimia</td><td>0</td><td>Pa rezultat</td></tr>
+                            <tr><td>Hyrje në Algoritme</td><td>Stacks dhe Queues</td><td>0</td><td>Pa rezultat</td></tr>
+                        </tbody>
+                    </table>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer" id="footer">
+        <div id="bottomLogo">
+            <h4>CampusLoop</h4>
+            <p>Gjithmonë për ju.</p>
+        </div>
+        <div id="bottomLinks">
+            <a href="index.html">Kryefaqja</a>
+            <a href="communityhub.html">Komuniteti Studentor</a>
+            <a href="digLibrary.html">Libraria Dixhitale</a>
+        </div>
+        <div id="devs">
+            <p>Ky projekt është i realizuar nga Gerona Mahmuti & Jehona Statovci.</p>
+        </div>
+    </footer>
+</body>
+</html>
