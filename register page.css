@@ -716,3 +716,253 @@ button,
     }
 
 }
+
+ .hero {
+     grid-template-columns: 195px 108px minmax(0, 1fr);
+     grid-template-rows: auto auto auto;
+     gap: 19px 14px;
+     padding: 60px 6% 70px;
+ }
+
+ #left {
+     grid-column: 1 / 4;
+     grid-row: 1;
+     align-self: start;
+     max-width: 600px;
+ }
+
+ #left h1 {
+     font-size: 42px;
+ }
+
+ #right {
+     grid-column: 1 / 4;
+     grid-row: 3;
+ }
+
+ .hero>.button:first-of-type {
+     grid-column: 1;
+     grid-row: 2;
+ }
+
+ .hero>.button:last-of-type {
+     grid-column: 2;
+     grid-row: 2;
+ }
+
+ .slider {
+     min-height: 310px;
+ }
+
+ .kartelat {
+     gap: 15px;
+ }
+
+ .kartelat>div {
+     padding: 24px;
+ }
+
+ #contactHeader {
+     gap: 0 30px;
+ }
+
+ #form {
+     padding: 25px;
+ }
+
+ #heroContent h1 {
+     font-size: 37px;
+ }
+
+ .registerSection {
+     display: block;
+     padding: 60px 6% 70px;
+ }
+
+ #registeHeader,
+ .registerInfo,
+ #accountLinks,
+ .registerNotice {
+     max-width: 700px;
+     margin-left: auto;
+     margin-right: auto;
+ }
+
+ #registeHeader {
+     margin-bottom: 24px;
+ }
+
+ .registerInfo {
+     margin-bottom: 21px;
+ }
+
+ #accountLinks {
+     margin-bottom: 24px;
+ }
+
+ .registerSection #form {
+     max-width: 700px;
+     margin: 0 auto 23px;
+ }
+ 
+
+ @media (max-width: 600px) {
+     body {
+         font-size: 15px;
+     }
+
+     #logo {
+         font-size: 23px;
+     }
+
+     #navigate {
+         gap: 11px 15px;
+         font-size: 13px;
+     }
+     }
+
+         #authLinks {
+             width: 100%;
+             margin-top: 3px;
+         }
+    
+         .hero {
+             grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+             gap: 13px 12px;
+             padding: 48px 6% 56px;
+         }
+    
+         #left {
+             grid-column: 1 / 3;
+         }
+    
+         #left h1 {
+             font-size: 34px;
+             letter-spacing: 0;
+         }
+    
+         #left p {
+             font-size: 15px;
+         }
+    
+         #right {
+             grid-column: 1 / 3;
+             grid-row: 3;
+         }
+    
+         .hero>.button {
+             padding: 11px 7px;
+             font-size: 13px;
+         }
+    
+         .hero>.button:first-of-type {
+             grid-column: 1;
+         }
+    
+         .hero>.button:last-of-type {
+             grid-column: 2;
+         }
+    
+         .slider {
+             min-height: 270px;
+             padding: 24px 18px 62px;
+         }
+    
+         .slide-image {
+             max-width: 220px;
+             height: 180px;
+             padding: 21px;
+         }
+    
+         .slider-controls {
+             left: 18px;
+             right: 18px;
+         }
+    
+         .sherbimet {
+             padding: 55px 6%;
+         }
+    
+         #sherbimetHeader h2,
+         #contactHeader h2 {
+             font-size: 27px;
+         }
+    
+         .kartelat {
+             grid-template-columns: 1fr;
+         }
+    
+         .kartelat>div {
+             padding: 22px;
+         }
+    
+         .contactForm {
+             padding: 55px 6% 65px;
+         }
+    
+         #contactHeader {
+             display: block;
+         }
+    
+         #contactHeader>h2 {
+             margin: 0 0 14px;
+         }
+    
+         #contactHeader>p {
+             margin-bottom: 27px;
+         }
+    
+         #form {
+             padding: 23px 19px;
+         }
+    
+         .footer {
+             grid-template-columns: 1fr;
+             padding: 35px 6% 23px;
+         }
+    
+         #bottomLinks {
+             gap: 9px 16px;
+         }
+    
+         #devs {
+             grid-column: 1;
+         }
+    
+         #heroContent h1 {
+             font-size: 30px;
+         }
+    
+         #heroContent p {
+             font-size: 15px;
+         }
+    
+         .registerSection {
+             padding: 49px 6% 59px;
+         }
+    
+         #registeHeader h2 {
+             font-size: 26px;
+         }
+    
+         .registerInfo {
+             padding: 19px;
+         }
+    
+         #accountLinks {
+             gap: 9px;
+         }
+    
+         #accountLinks a {
+             padding: 9px 12px;
+             font-size: 13px;
+         }
+    
+         .registerSection #form {
+             padding: 24px 19px;
+         }
+    
+         .registerSection #form legend {
+             font-size: 18px;
+         }
+         
