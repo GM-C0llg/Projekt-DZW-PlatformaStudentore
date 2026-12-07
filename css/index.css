@@ -1,0 +1,262 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #25445f;
+    background-color: #ffffff;
+}
+
+h1,
+h2,
+h3,
+h4,
+p {
+    margin-top: 0;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button,
+input,
+select,
+textarea {
+    font: inherit;
+}
+
+button,
+.button {
+    cursor: pointer;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+    padding: 17px 6%;
+    background-color: #ffffff;
+    border-bottom: 1px solid #d9e7f5;
+}
+
+#logo {
+    color: #184e7b;
+    font-size: 26px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+#navigate {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 12px 23px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+#navigate>a:hover,
+#bottomLinks a:hover {
+    color: #297fbc;
+}
+
+#authLinks,
+#profile {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-left: 5px;
+}
+
+#authLinks a:first-child {
+    color: #215a88;
+}
+
+#authLinks a:last-child,
+#logOut {
+    padding: 9px 17px;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: bold;
+    background-color: #2878b4;
+    border: 1px solid #2878b4;
+    border-radius: 7px;
+}
+
+#authLinks a:last-child:hover,
+#logOut:hover {
+    background-color: #185888;
+}
+
+.hero {
+    display: grid;
+    grid-template-columns: 195px 108px minmax(0, 1fr) minmax(370px, 1.1fr);
+    grid-template-rows: 1fr auto;
+    column-gap: 14px;
+    row-gap: 25px;
+    align-items: center;
+    padding: 83px 6% 95px;
+    background: linear-gradient(115deg, #fafdff 0%, #edf7ff 55%, #dceefe 100%);
+}
+
+#left {
+    grid-column: 1 / 4;
+    grid-row: 1;
+    align-self: end;
+    max-width: 550px;
+}
+
+#left h1 {
+    margin-bottom: 20px;
+    max-width: 520px;
+    color: #153f66;
+    font-size: 49px;
+    line-height: 1.16;
+    letter-spacing: -0.7px;
+}
+
+#left h1 strong {
+    color: #287ebc;
+}
+
+#left p {
+    max-width: 480px;
+    margin-bottom: 0;
+    color: #55718b;
+    font-size: 17px;
+}
+
+#right {
+    grid-column: 4;
+    grid-row: 1 / 3;
+    align-self: center;
+    min-width: 0;
+}
+
+.hero>.button {
+    display: inline-block;
+    padding: 12px 13px;
+    font-size: 14px;
+    font-weight: bold;
+    text-align: center;
+    border: 1px solid #2678b7;
+    border-radius: 8px;
+    color: #ffffff;
+    background-color: #2678b7;
+}
+
+.hero>.button:hover {
+    background-color: #195b8d;
+}
+
+.hero>.button:first-of-type {
+    grid-column: 1;
+    grid-row: 2;
+}
+
+.hero>.button:last-of-type {
+    grid-column: 2;
+    grid-row: 2;
+    color: #206599;
+    background-color: #ffffff;
+    border-color: #b7d4eb;
+}
+
+.hero>.button:last-of-type:hover {
+    background-color: #ebf6ff;
+}
+
+.slider {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 348px;
+    padding: 32px 30px 65px;
+    overflow: hidden;
+    border-radius: 18px;
+    border: 1px solid #c4ddf3;
+    background: linear-gradient(140deg, #e6f4ff, #cbe7ff);
+    box-shadow: 0 10px 25px rgba(27, 77, 117, 0.08);
+}
+
+.slide-image {
+    display: none;
+    width: 78%;
+    max-width: 280px;
+    height: 230px;
+    object-fit: contain;
+    padding: 27px;
+    background-color: #ffffff;
+    border: 1px solid #d6e8f7;
+    border-radius: 16px;
+}
+
+.slide-image:first-of-type {
+    display: block;
+}
+
+.slider-controls {
+    position: absolute;
+    left: 30px;
+    right: 30px;
+    bottom: 17px;
+    display: flex;
+    justify-content: flex-end;
+    gap: 9px;
+    padding-top: 15px;
+    border-top: 1px solid #b0d2ec;
+}
+
+.slider-controls button {
+    width: 35px;
+    height: 35px;
+    color: #1e648f;
+    background-color: #ffffff;
+    border: 1px solid #a8cde7;
+    border-radius: 7px;
+    font-size: 16px;
+}
+
+.slider-controls button:hover {
+    background-color: #eff8ff;
+}
+
+.sherbimet {
+    padding: 75px 6% 82px;
+    background-color: #ffffff;
+}
+
+#sherbimetHeader {
+    max-width: 690px;
+    margin: 0 auto 34px;
+    text-align: center;
+}
+
+#sherbimetHeader h2,
+#contactHeader h2 {
+    margin-bottom: 13px;
+    color: #174971;
+    font-size: 32px;
+    line-height: 1.25;
+}
+
+#sherbimetHeader p {
+    color: #617a91;
+}
