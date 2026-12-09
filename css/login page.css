@@ -333,7 +333,42 @@ button {
     font-size: 12px;
 }
 
-@media (max-width: 600px) {
+@media (max-width: 900px){
+    .navbar {
+        padding: 14px 5%;
+    }
+
+    .kryesorja {
+        padding: 36px 5% 50px;
+    }
+
+    .kutia-hyrjes {
+        max-width: 460px;
+    }
+
+    .footer {
+        grid-template-columns: 1fr;
+        padding: 26px 5% 18px;
+    }
+
+    #bottomLinks {
+        gap: 10px 16px;
+    }
+
+    #devs {
+        grid-column: 1;
+    }
+}
+
+@media (max-width: 600px){
+    .navbar {
+        padding: 14px 4%;
+    }
+
+    .navbar .logo {
+        font-size: 22px;
+    }
+
     .kryesorja {
         padding: 24px 4% 40px;
     }
@@ -346,12 +381,28 @@ button {
         font-size: 22px;
     }
 
+    .switch {
+        gap: 4px;
+    }
+
+    .switch a {
+        padding: 8px 6px;
+        font-size: 12px;
+    }
+
+    .rreshti-fjalekalimi input {
+        min-width: 0;
+    }
+
+    .demo-buttons {
+        flex-direction: column;
+    }
+
     .footer {
-        grid-template-columns: 1fr;
         padding: 24px 5% 18px;
     }
 
-    #devs {
-        grid-column: 1;
+    #bottomLinks {
+        gap: 10px 14px;
     }
 }

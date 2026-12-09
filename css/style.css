@@ -1,3 +1,4 @@
+/*Stilizimi i kryefaqes dhe stilizimi i disa elementeve standarde*/
 * {
     box-sizing: border-box;
 }
@@ -630,5 +631,369 @@ button, .button {
 
     #devs {
         grid-column: 1;
+    }
+}
+
+
+/*Stilizimi i register.html*/
+#bottomLogo h3{
+    margin-bottom: 3px;
+    font-size: 23px;
+    color: #ffffff;
+}
+
+#heroContent{
+    grid-column: 1 / -1;
+    grid-row: 1 / 3;
+    width: 100%;
+    max-width: 760px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+#heroContent h1{
+    margin-bottom: 17px;
+    color: #153f66;
+    font-size: 43px;
+    line-height: 1.2;
+}
+
+#heroContent p{
+    max-width: 620px;
+    margin: 0 auto;
+    color: #55718b;
+    font-size: 17px;
+}
+
+.registerSection{
+    display: grid;
+    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+    grid-template-rows: auto auto auto 1fr;
+    gap: 22px 60px;
+    align-items: start;
+    padding: 75px 6% 90px;
+    background-color: #f2f9ff;
+}
+
+#registeHeader{
+    grid-column: 1;
+    grid-row: 1;
+}
+
+#registeHeader h2{
+    margin-bottom: 13px;
+    color: #174971;
+    font-size: 31px;
+    line-height: 1.25;
+}
+
+#registeHeader p{
+    margin-bottom: 0;
+    color: #58758c;
+    font-size: 16px;
+}
+
+.registerInfo{
+    grid-column: 1;
+    grid-row: 2;
+    padding: 23px 25px;
+    background-color: #e4f2ff;
+    border: 1px solid #cbdff1;
+    border-radius: 12px;
+}
+
+.registerInfo h4{
+    margin-bottom: 9px;
+    color: #205e8c;
+    font-size: 17px;
+}
+
+.registerInfo p{
+    margin-bottom: 0;
+    color: #496f8d;
+    font-size: 14px;
+}
+
+#accountLinks{
+    grid-column: 1;
+    grid-row: 3;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+}
+
+#accountLinks p{
+    width: 100%;
+    margin: 0;
+    color: #315875;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+#accountLinks a{
+    display: inline-block;
+    padding: 9px 15px;
+    color: #216897;
+    background-color: #ffffff;
+    border: 1px solid #bed9ee;
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+#accountLinks a:hover{
+    background-color: #e5f3ff;
+}
+
+#accountLinks a:last-child{
+    color: #ffffff;
+    background-color: #2878b4;
+    border-color: #2878b4;
+}
+
+#accountLinks a:last-child:hover{
+    background-color: #185888;
+}
+
+.registerSection #form{
+    grid-column: 2;
+    grid-row: 1 / 5;
+    min-width: 0;
+    padding: 35px;
+    background-color: #ffffff;
+    border: 1px solid #ccdfef;
+    border-radius: 14px;
+    box-shadow: 0 8px 25px rgba(29, 82, 120, 0.06);
+}
+
+.registerSection #form fieldset{
+    min-width: 0;
+    margin: 0 0 24px;
+    padding: 0 0 22px;
+    border: 0;
+    border-bottom: 1px solid #dceaf5;
+}
+
+.registerSection #form legend{
+    margin-bottom: 14px;
+    padding: 0;
+    color: #174971;
+    font-size: 19px;
+    font-weight: bold;
+}
+
+.registerSection .formGroup{
+    margin-bottom: 16px;
+}
+
+.registerSection .formGroup:last-child{
+    margin-bottom: 0;
+}
+
+.registerSection #form .formGroup label{
+    display: block;
+    margin: 0 0 6px;
+    color: #315875;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.registerSection #form input:not([type="radio"]):not([type="checkbox"]),
+.registerSection #form select{
+    display: block;
+    width: 100%;
+    min-width: 0;
+    height: 45px;
+    padding: 10px 13px;
+    color: #24445c;
+    background-color: #fbfdff;
+    border: 1px solid #c5d9e9;
+    border-radius: 7px;
+}
+
+.registerSection #form input:focus,
+.registerSection #form select:focus{
+    outline: 2px solid #98c9ef;
+    outline-offset: 1px;
+    border-color: #3788c5;
+}
+
+.registerSection #form input[type="radio"],
+.registerSection #form input[type="checkbox"]{
+    width: 16px;
+    height: 16px;
+    min-height: 0;
+    padding: 0;
+    margin: 0;
+    accent-color: #2878b4;
+}
+
+#signupForm fieldset:nth-of-type(2) .formGroup{
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.registerSection #form fieldset:nth-of-type(2) .formGroup label{
+    display: inline;
+    margin: 0 20px 0 0;
+    font-weight: normal;
+}
+
+#signupForm fieldset:nth-of-type(3) .formGroup{
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    column-gap: 8px;
+}
+
+.registerSection #form fieldset:nth-of-type(3) .formGroup label{
+    grid-column: 1 / -1;
+}
+
+#showPassword{
+    padding: 0 16px;
+    color: #206599;
+    background-color: #eef7ff;
+    border: 1px solid #bcd8ed;
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+#showPassword:hover{
+    background-color: #dcefff;
+}
+
+.agreement{
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin: 2px 0 19px;
+}
+
+.registerSection #form .agreement input{
+    flex-shrink: 0;
+    margin-top: 3px;
+}
+
+.registerSection #form .agreement label{
+    display: inline;
+    margin: 0;
+    color: #47657e;
+    font-size: 13px;
+    font-weight: normal;
+}
+
+.fromButton button {
+    display: block;
+    width: 100%;
+    padding: 13px 18px;
+    color: #ffffff;
+    background-color: #2678b7;
+    border: 1px solid #2678b7;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.fromButton button:hover {
+    background-color: #185b8b;
+}
+
+.registerNotice {
+    grid-column: 1;
+    grid-row: 4;
+    align-self: start;
+    margin-top: 5px;
+    color: #58758c;
+    font-size: 14px;
+}
+
+@media (max-width: 900px) {
+    #heroContent h1 {
+        font-size: 38px;
+    }
+
+    .registerSection {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+        gap: 20px;
+        padding: 55px 6% 70px;
+    }
+
+    #registeHeader,
+    .registerInfo,
+    #accountLinks,
+    .registerSection #form {
+        grid-column: 1;
+        grid-row: auto;
+    }
+
+    #registeHeader {
+        max-width: 650px;
+    }
+
+    .registerInfo {
+        max-width: 650px;
+    }
+
+    #accountLinks {
+        margin-bottom: 5px;
+    }
+
+    .registerSection #form {
+        width: 100%;
+        max-width: 710px;
+    }
+
+    .registerNotice {
+        grid-row: 5;
+        max-width: 710px;
+    }
+}
+
+@media (max-width: 600px) {
+    #heroContent h1 {
+        font-size: 30px;
+    }
+
+    #heroContent p {
+        font-size: 15px;
+    }
+
+    .registerSection {
+        padding: 45px 5% 60px;
+        gap: 19px;
+    }
+
+    #registeHeader h2 {
+        font-size: 26px;
+    }
+
+    .registerInfo {
+        padding: 18px;
+    }
+
+    #accountLinks {
+        gap: 9px;
+    }
+
+    #accountLinks a {
+        padding: 8px 11px;
+        font-size: 12px;
+    }
+
+    .registerSection #form {
+        padding: 23px 19px;
+    }
+
+    .registerSection #form legend {
+        font-size: 17px;
+    }
+
+    #showPassword {
+        padding: 0 11px;
     }
 }
