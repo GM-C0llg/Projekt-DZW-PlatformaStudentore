@@ -1998,3 +1998,454 @@ button, .button {
     }
 }
 
+.studentWorkspace {
+    padding-top: 48px;
+    background-color: #f2f9ff;
+}
+
+.studentInfo,
+.workspaceLayout {
+    width: 88%;
+    max-width: 1180px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.studentInfo {
+    padding: 32px 38px;
+    background: linear-gradient(110deg, #e8f5ff, #dceefe);
+    border: 1px solid #d1e6f7;
+    border-radius: 13px;
+}
+
+.studentInfo h1 {
+    margin-bottom: 10px;
+    color: #174971;
+    font-size: 34px;
+    line-height: 1.25;
+}
+
+.studentInfo p {
+    margin-bottom: 9px;
+    color: #55718b;
+    font-size: 15px;
+}
+
+.studentInfo p:last-child {
+    margin-bottom: 0;
+    font-size: 14px;
+}
+
+.workspaceLayout {
+    display: flex;
+    align-items: flex-start;
+    gap: 22px;
+    margin-top: 28px;
+    margin-bottom: 76px;
+}
+
+.studentSidebar {
+    flex: 0 0 225px;
+    padding: 24px 18px;
+    background-color: #ffffff;
+    border: 1px solid #d2e3f1;
+    border-radius: 12px;
+}
+
+.studentSidebar h2 {
+    margin-bottom: 15px;
+    color: #174971;
+    font-size: 19px;
+}
+
+.studentSidebar h3 {
+    margin: 24px 0 12px;
+    padding-top: 15px;
+    color: #174971;
+    font-size: 15px;
+    border-top: 1px solid #e0ebf5;
+}
+
+.studentSidebar ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.studentSidebar li {
+    margin-bottom: 5px;
+}
+
+.studentSidebar li a {
+    display: block;
+    padding: 9px 11px;
+    color: #315875;
+    font-size: 13px;
+    border-radius: 7px;
+}
+
+.studentSidebar li a:hover {
+    color: #175b90;
+    background-color: #eaf5ff;
+}
+
+.studentContent {
+    flex: 1 1 0;
+    min-width: 0;
+}
+
+.studentContent>section {
+    margin-bottom: 22px;
+    padding: 25px 26px;
+    background-color: #ffffff;
+    border: 1px solid #d2e3f1;
+    border-radius: 12px;
+}
+
+.studentContent>section:last-child {
+    margin-bottom: 0;
+}
+
+.studentContent h2 {
+    margin-bottom: 12px;
+    color: #174971;
+    font-size: 23px;
+    line-height: 1.3;
+}
+
+.studentContent>section>p {
+    margin-bottom: 20px;
+    color: #58758c;
+    font-size: 14px;
+}
+
+.summaryCards,
+.courseCards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.summaryCard {
+    flex: 1 1 155px;
+    min-width: 0;
+    padding: 19px;
+    background-color: #f2f9ff;
+    border: 1px solid #d8e8f6;
+    border-radius: 10px;
+}
+
+.summaryCard h3 {
+    margin-bottom: 14px;
+    color: #315875;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+.summaryCard p {
+    margin-bottom: 0;
+    color: #17639a;
+    font-size: 29px;
+    font-weight: bold;
+}
+
+.courseCard {
+    display: flex;
+    flex: 1 1 245px;
+    flex-direction: column;
+    align-items: flex-start;
+    min-width: 0;
+    padding: 22px;
+    background-color: #f5faff;
+    border: 1px solid #d8e8f6;
+    border-radius: 10px;
+}
+
+.courseCard h3 {
+    margin-bottom: 10px;
+    color: #195c8b;
+    font-size: 17px;
+    line-height: 1.35;
+}
+
+.courseCard p {
+    flex: 1 1 auto;
+    margin-bottom: 19px;
+    color: #58758c;
+    font-size: 13px;
+}
+
+.courseCard a,
+.lectureTable a {
+    display: inline-block;
+    padding: 9px 13px;
+    color: #ffffff;
+    background-color: #2878b4;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.courseCard a:hover,
+.lectureTable a:hover {
+    background-color: #185888;
+}
+
+.courseLectures>h3 {
+    margin: 28px 0 13px;
+    padding-left: 12px;
+    color: #195c8b;
+    font-size: 17px;
+    border-left: 3px solid #3987be;
+}
+
+.lectureTable,
+.examTable,
+.progressTable {
+    width: 100%;
+    margin-bottom: 18px;
+    border-collapse: collapse;
+    font-size: 13px;
+}
+
+.lectureTable th,
+.lectureTable td,
+.examTable th,
+.examTable td,
+.progressTable th,
+.progressTable td {
+    padding: 12px 13px;
+    text-align: left;
+    vertical-align: top;
+    border: 1px solid #d8e8f6;
+}
+
+.lectureTable th,
+.examTable th,
+.progressTable th {
+    color: #174971;
+    background-color: #e8f4ff;
+    font-weight: bold;
+}
+
+.lectureTable tbody tr:nth-child(even),
+.examTable tbody tr:nth-child(even),
+.progressTable tbody tr:nth-child(even) {
+    background-color: #f7fbff;
+}
+
+.lectureTable td,
+.examTable td,
+.progressTable td {
+    color: #4c6982;
+}
+
+.lectureTable a {
+    padding: 7px 10px;
+    white-space: nowrap;
+    font-size: 12px;
+}
+
+.notesForm {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 17px;
+}
+
+.notesForm .field {
+    display: flex;
+    flex: 1 1 245px;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.notesForm .field:nth-child(3),
+.notesForm .field:nth-child(4) {
+    flex: 0 0 100%;
+}
+
+.notesForm label {
+    margin-bottom: 6px;
+    color: #315875;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.notesForm input,
+.notesForm select,
+.notesForm textarea {
+    width: 100%;
+    min-width: 0;
+    padding: 11px 12px;
+    color: #25445f;
+    background-color: #fbfdff;
+    border: 1px solid #c5d9e9;
+    border-radius: 7px;
+}
+
+.notesForm textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.notesForm input[type="file"] {
+    background-color: #f2f9ff;
+}
+
+.notesForm input:focus,
+.notesForm select:focus,
+.notesForm textarea:focus {
+    border-color: #3788c5;
+    outline-color: #3788c5;
+}
+
+#saveNote {
+    padding: 12px 20px;
+    color: #ffffff;
+    background-color: #2878b4;
+    border: 1px solid #2878b4;
+    border-radius: 7px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+#saveNote:hover {
+    background-color: #185888;
+}
+
+.studentWorkspace>.footer {
+    width: 100%;
+}
+
+@media (max-width: 900px) {
+    .studentWorkspace {
+        padding-top: 36px;
+    }
+
+    .studentInfo,
+    .workspaceLayout {
+        width: 90%;
+    }
+
+    .studentInfo {
+        padding: 28px;
+    }
+
+    .studentInfo h1 {
+        font-size: 30px;
+    }
+
+    .workspaceLayout {
+        flex-direction: column;
+        gap: 20px;
+        margin-top: 22px;
+        margin-bottom: 55px;
+    }
+
+    .studentSidebar,
+    .studentContent {
+        width: 100%;
+        flex: 0 0 auto;
+    }
+
+    .studentSidebar nav ul {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 5px 10px;
+    }
+
+    .studentSidebar nav li {
+        margin-bottom: 0;
+    }
+
+    .studentSidebar h3 {
+        margin-top: 17px;
+    }
+
+    .studentSidebar>ul {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px 10px;
+    }
+
+    .studentContent>section {
+        padding: 23px;
+    }
+}
+
+@media (max-width: 600px) {
+    .studentWorkspace {
+        padding-top: 24px;
+    }
+
+    .studentInfo,
+    .workspaceLayout {
+        width: 90%;
+    }
+
+    .studentInfo {
+        padding: 23px 20px;
+    }
+
+    .studentInfo h1 {
+        font-size: 27px;
+    }
+
+    .studentInfo p {
+        font-size: 14px;
+    }
+
+    .studentSidebar {
+        padding: 20px 17px;
+    }
+
+    .studentContent>section {
+        padding: 20px 17px;
+    }
+
+    .studentContent h2 {
+        font-size: 21px;
+    }
+
+    .summaryCard {
+        flex: 1 1 125px;
+        padding: 16px;
+    }
+
+    .summaryCard h3 {
+        font-size: 13px;
+    }
+
+    .summaryCard p {
+        font-size: 25px;
+    }
+
+    .courseCard {
+        flex: 1 1 100%;
+        padding: 19px;
+    }
+
+    .lectureTable,
+    .examTable,
+    .progressTable {
+        display: block;
+        max-width: 100%;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+
+    .lectureTable th,
+    .lectureTable td,
+    .examTable th,
+    .examTable td,
+    .progressTable th,
+    .progressTable td {
+        padding: 11px;
+    }
+
+    .notesForm .field {
+        flex: 0 0 100%;
+    }
+}
+
