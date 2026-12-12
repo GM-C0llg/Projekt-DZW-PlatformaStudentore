@@ -1709,3 +1709,292 @@ button, .button {
 }
 
 /*...*/
+.actionSecondary {
+    display: inline-block;
+    padding: 10px 14px;
+    color: #206599;
+    background-color: #f5faff;
+    border: 1px solid #c1dced;
+    border-radius: 7px;
+    font-size: 13px;
+    text-align: center;
+}
+
+.actionSecondary:hover {
+    background-color: #e3f2ff;
+}
+
+.helpfulBtn[aria-pressed="true"] {
+    color: #ffffff;
+    background-color: #2878b4;
+}
+
+.emptyState {
+    padding: 35px 20px;
+    text-align: center;
+    background-color: #ffffff;
+    border: 1px solid #d2e3f1;
+    border-radius: 12px;
+}
+
+.emptyState h3 {
+    margin-bottom: 9px;
+    color: #174971;
+}
+
+.emptyState p {
+    color: #58758c;
+}
+
+.pdfDialog,
+.uploadDialog {
+    width: min(92%, 850px);
+    max-height: 90vh;
+    padding: 24px;
+    color: #25445f;
+    background-color: #ffffff;
+    border: 1px solid #c5d9e9;
+    border-radius: 14px;
+    box-shadow: 0 15px 50px rgba(27, 77, 117, 0.17);
+}
+
+.pdfDialog::backdrop,
+.uploadDialog::backdrop {
+    background-color: rgba(19, 44, 68, 0.55);
+}
+
+.dialogHeading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 18px;
+}
+
+.dialogHeading h2 {
+    margin: 0;
+    color: #174971;
+    font-size: 22px;
+}
+
+.iconClose {
+    padding: 5px 12px;
+    color: #174971;
+    background-color: #edf7ff;
+    border: 1px solid #c5d9e9;
+    border-radius: 7px;
+    font-size: 23px;
+}
+
+#pdfViewer {
+    display: block;
+    width: 100%;
+    height: 58vh;
+    border: 1px solid #d2e3f1;
+    border-radius: 8px;
+}
+
+.dialogNote {
+    margin: 12px 0 0;
+    color: #58758c;
+    font-size: 13px;
+}
+
+.dialogNote a {
+    color: #17639a;
+    text-decoration: underline;
+}
+
+.uploadForm {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.uploadForm label {
+    margin-top: 10px;
+    color: #315875;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.uploadForm input,
+.uploadForm select,
+.uploadForm textarea {
+    width: 100%;
+    min-width: 0;
+    padding: 11px 12px;
+    color: #25445f;
+    background-color: #f9fcff;
+    border: 1px solid #c5d9e9;
+    border-radius: 7px;
+}
+
+.uploadForm textarea {
+    resize: vertical;
+}
+
+.uploadNotice,
+.uploadMessage {
+    margin: 5px 0;
+    color: #668198;
+    font-size: 12px;
+}
+
+.uploadActions {
+    display: flex;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 12px;
+}
+
+@media (max-width: 900px) {
+    .library {
+        padding: 38px 5% 65px;
+    }
+
+    .libraryInfo {
+        padding: 28px;
+    }
+
+    .libraryLayout {
+        flex-direction: column;
+        gap: 22px;
+    }
+
+    .librarySidebar,
+    .libraryResults {
+        width: 100%;
+        flex: 0 0 auto;
+    }
+
+    .librarySidebar {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: flex-start;
+        gap: 0 16px;
+    }
+
+    .sidebarHeading {
+        flex: 0 0 100%;
+    }
+
+    .filterField {
+        flex: 1 1 185px;
+    }
+
+    .sidebarNote {
+        flex: 1 1 290px;
+    }
+
+    .communityShortcut {
+        flex: 1 1 250px;
+        margin-top: 0;
+    }
+}
+
+@media (max-width: 600px) {
+    .library {
+        padding: 26px 5% 55px;
+    }
+
+    .libraryInfo {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 20px;
+        padding: 24px 20px;
+    }
+
+    #libraryTitle {
+        font-size: 28px;
+    }
+
+    .intoStat {
+        flex: 0 0 auto;
+        min-height: 0;
+        width: 100%;
+        padding: 12px;
+    }
+
+    .intoStat strong {
+        font-size: 27px;
+    }
+
+    .searchSection {
+        margin-top: 18px;
+        margin-bottom: 18px;
+    }
+
+    .searchWrapper {
+        gap: 8px;
+        padding: 6px 11px;
+    }
+
+    #resourceSearch {
+        font-size: 13px;
+    }
+
+    .librarySidebar {
+        display: block;
+        padding: 20px 17px;
+    }
+
+    .filterField {
+        margin-bottom: 16px;
+    }
+
+    .communityShortcut {
+        margin-top: 14px;
+    }
+
+    .resultsHeading {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    #resultsTitle {
+        font-size: 20px;
+    }
+
+    .resourceCard {
+        gap: 12px;
+        padding: 17px 14px;
+    }
+
+    .pdfIcon {
+        flex: 0 0 43px;
+        height: 55px;
+        font-size: 12px;
+    }
+
+    .resourceTitleRow h3 {
+        flex-basis: 100%;
+        font-size: 16px;
+    }
+
+    .resourceActions {
+        align-items: stretch;
+    }
+
+    .resourceActions .viewPdf,
+    .resourceActions .actionSecondary {
+        flex: 1 1 120px;
+        padding: 9px 11px;
+    }
+
+    .pdfDialog,
+    .uploadDialog {
+        width: 95%;
+        padding: 17px;
+    }
+
+    .dialogHeading h2 {
+        font-size: 18px;
+    }
+
+    #pdfViewer {
+        height: 53vh;
+    }
+}
+
