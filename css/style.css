@@ -1232,4 +1232,141 @@ button, .button {
     width: 100%;
 }
 
-/*Vazhdim..*/
+
+
+.communityGuidelines {
+    flex: 0 0 255px;
+    align-self: flex-start;
+    padding: 23px 20px;
+    background-color: #ffffff;
+    border: 1px solid #d2e3f1;
+    border-radius: 12px;
+}
+
+.communityGuidelines h2 {
+    margin-bottom: 15px;
+    color: #174971;
+    font-size: 19px;
+}
+
+.communityGuidelines p {
+    margin-bottom: 13px;
+    color: #58758c;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.guidelinesNotice {
+    margin-top: 18px;
+    padding: 13px 15px;
+    background-color: #e3f2ff;
+    border-left: 3px solid #3987be;
+    border-radius: 6px;
+}
+
+.guidelinesNotice p {
+    margin-bottom: 0;
+    color: #315875;
+    font-size: 13px;
+}
+
+.community>.footer {
+    flex: 0 0 100%;
+    width: 100%;
+    margin-top: 18px;
+}
+
+@media (max-width: 900px) {
+    .community {
+        column-gap: 18px;
+        row-gap: 20px;
+    }
+
+    .community>#mainhead {
+        flex: 0 0 90%;
+    }
+
+    .sidebarComunity {
+        flex: 0 0 215px;
+        margin-left: 5%;
+    }
+
+    .discussionFeed {
+        flex: 1 1 390px;
+        max-width: none;
+        margin-right: 5%;
+    }
+
+    .communityGuidelines {
+        flex: 0 0 90%;
+    }
+
+    .community>.footer {
+        margin-top: 0;
+    }
+}
+
+@media (max-width: 600px) {
+    .community {
+        row-gap: 18px;
+        padding-top: 25px;
+    }
+
+    .community>#mainhead,
+    .sidebarComunity,
+    .discussionFeed,
+    .communityGuidelines {
+        flex: 0 0 90%;
+        width: 90%;
+        max-width: none;
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    .community>#mainhead {
+        padding: 23px 20px;
+    }
+
+    #titleComunity {
+        font-size: 26px;
+    }
+
+    .sidebarComunity {
+        padding: 20px;
+    }
+
+    .discussionFeed>h2 {
+        font-size: 21px;
+    }
+
+    .dToolbar {
+        padding: 15px;
+    }
+
+    .dFilters {
+        gap: 9px;
+    }
+
+    .dFilters select {
+        min-width: 0;
+        max-width: 100%;
+    }
+
+    .postCard {
+        padding: 18px;
+    }
+
+    .postCard h3 {
+        font-size: 16px;
+    }
+
+    .communityGuidelines {
+        padding: 20px;
+    }
+
+    .community>.footer {
+        flex: 0 0 100%;
+        width: 100%;
+        margin-top: 0;
+    }
+}
