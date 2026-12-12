@@ -1,13 +1,14 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="sq">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Librari Dixhitale</title>
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <header class="header" id="header">
-    <div id="logo">Campus</div>
+    <div id="logo">CampusLoop</div>
 
     <nav id="navigate">
       <a href="index.html#home">Kryefaqja</a>
@@ -26,24 +27,22 @@
           <button type="button" id="logOut">Dil</button>
         </div>
 
-        <main class="library">
+    </nav>
+  </header>
+
+  <main class="library">
           <section class="libraryInfo" aria-labelledby="libraryTitle">
             <div>
               <h1 id="libraryTitle">Libraria Dixhitale</h1>
-              <p>Gjej shënime, shpjegime dhe udhëzues nga studentët. Shlfeto materialet sipas lëndës dhe shkarko PDF-të për studim.</p>
-              <p>Ju inkurajojmë të publikoni shënimet e juaj të hulumtuar nëse janë të verifikuar nga profesorët!</p>
-            </div>
-
-            <div class="intoStat" aria-label="Numri i materialeve për demonstrim">
-              <strong>04</strong>
-              <span>Materiale</span>
+              <p>Gjej shënime, shpjegime dhe udhëzues nga studentët. Shfleto materialet sipas lëndës dhe shkarko PDF-të për studim.</p>
+              <p>Ndaj shënimet dhe materialet e tua me komunitetin për të ndihmuar studentët e tjerë.</p>
             </div>
           </section>
 
           <section class="searchSection" aria-label="Kërko në librari">
             <label for="resourceSearch" class="visuallyHidden">Kërko sipas emrit, titullit apo lëndës</label>
             <div class="searchWrapper">
-              <span class="searchSymbol" arial-hidden="true">⌕</span>
+              <span class="searchSymbol" aria-hidden="true">⌕</span>
               <input type="search" id="resourceSearch" placeholder="Kërko poliformizmin, algoritmet, ERD..." autocomplete="off">
               <button type="button" id="clearSearch" class="clearSearch" hidden>Pastro</button>
             </div>
@@ -62,10 +61,10 @@
                 <select id="courseFilter">
                   <option value="all">Të gjitha lëndët</option>
                   <option value="cs2">Shkenca Kompjuterike 2</option>
-                  <option vlaue="algo">Hyrje në Algoritme</option>
-                  <option value="design">Dizajni dhe Zhvillimi i Webit</option>
+                  <option value="algorithms">Hyrje në Algoritme</option>
+                  <option value="web">Dizajni dhe Zhvillimi i Webit</option>
                   <option value="net">Rrjeta Kompjuterike dhe Komunikimi</option>
-                  <option value="database">Sistemi i Bazës së të Dhënave</option>
+                  <option value="databases">Sistemi i Bazës së të Dhënave</option>
                   <option value="math">Struktura Diskrete</option>
                 </select>
               </div>
@@ -73,9 +72,9 @@
               <div class="filterField">
                 <label for="reviewFilter">Statusi i shqyrtimit</label>
                 <select id="reviewFilter">
-                  <option id="all">Të gjitha materialet</option>
-                  <option id="reviewed">Të shqyrtuara</option>
-                  <option id="unreviewed">Të pashqyrtuara</option>
+                  <option value="all">Të gjitha materialet</option>
+                  <option value="reviewed">Të shqyrtuara</option>
+                  <option value="unreviewed">Të pashqyrtuara</option>
                 </select>
               </div>
 
@@ -85,21 +84,17 @@
                         <option value="relevant">Më relevante</option>
                         <option value="recent">Më të rejat</option>
                         <option value="helpful">Më të dobishmet</option>
-                        <option value="title">Titulli A–Z</option>
+                        <option value="title">Titulli A-Z</option>
                     </select>
                 </div>
-                <div class="sidebarNote">
-                    <span aria-hidden="true">i</span>
-                    <p>Etiketat e shqyrtimit në këtë version janë vetëm demonstrative. Nuk ka ende verifikim real universitar.</p>
-                </div>
-                <a href="communityhub.html" class="communityShortcut">Ke pyetje? Vizito Komunitetin Studentor <span aria-hidden="true">→</span></a>
+                <a href="communityhub.html" class="communityShortcut">Ke pyetje? Vizito Komunitetin Studentor</a>
             </aside>
 
             <section class="libraryResults" aria-labelledby="resultsTitle">
                 <div class="resultsHeading">
                     <div>
                         <h2 id="resultsTitle">Materiale të kontribuara nga studentët</h2>
-                        <p id="resultCount" role="status">4 materiale shembull</p>
+                        <p id="resultCount" role="status">4 materiale</p>
                     </div>
                     <button type="button" class="primaryButton" id="openUpload">+ Ngarko PDF</button>
                 </div>
@@ -138,7 +133,6 @@
                             </div>
                         </div>
                     </article>
-          </section>
         <article class="resourceCard" data-resource-id="html" data-course="web" data-reviewed="reviewed" data-helpful="82"
           data-date="2026-11-07" data-title="HTML Forms"
           data-keywords="html forms labels input password radio checkbox validation web design">
@@ -146,7 +140,7 @@
           <div class="resourceDetails">
             <div class="resourceTitleRow">
               <h3>HTML Forms - Labels, Inputs dhe Validimi</h3>
-              <span class="reviewBadge">Shqyrtuar (demo)</span>
+              <span class="reviewBadge">Shqyrtuar</span>
             </div>
             <p class="resourceMeta">Dizajnimi dhe Zhvillimi i Uebit | Kontribut studentor </p>
             <p class="resourceDescription">Si lidhen labels me inputet dhe si organizohen formularët HTML.</p>
@@ -169,13 +163,13 @@
               <h3>Primary dhe Foreign Keys - Shënime</h3>
               <span class="reviewBadge unreviewed">Pa shqyrtim</span>
             </div>
-            <p class="resourceMeta">Sistemet e Bazës së të Dhënave · Kontribut studentor · PDF shembull</p>
+            <p class="resourceMeta">Sistemet e Bazës së të Dhënave · Kontribut studentor</p>
             <p class="resourceDescription">Kuptimi i PK dhe FK, lidhjet ndërmjet tabelave dhe shembuj ERD.</p>
             <div class="resourceActions">
               <button type="button" class="viewPdf actionPrimary" data-pdf="pdfs/database_keys.pdf"
-                data-title="Primary dhe Foreign Keys">Shiko PDF ↗</button>
-              <a href="pdfs/database_keys.pdf" download="Primary_Foreign_Keys.pdf" class="actionSecondary">Shkarko ↓</a>
-              <button type="button" class="helpfulBtn actionSecondary" aria-pressed="false">♡ E dobishme · <span
+                data-title="Primary dhe Foreign Keys">Shiko PDF</button>
+              <a href="pdfs/database_keys.pdf" download="Primary_Foreign_Keys.pdf" class="actionSecondary">Shkarko</a>
+              <button type="button" class="helpfulBtn actionSecondary" aria-pressed="false"> E dobishme |<span
                   class="helpfulNumber">35</span></button>
             </div>
           </div>
@@ -191,32 +185,20 @@
         </div>
         </main>
         
-        <footer class="siteFooter">
-          <div class="footerInner">
-            <div><strong>CampusLoop</strong>
-              <p>Projekt demonstrues akademik. Nuk përfaqëson partneritet real me universitete.</p>
-            </div>
-            <nav aria-label="Lidhjet në fund të faqes">
-              <a href="index.html">Kryefaqja</a>
-              <a href="communityhub.html">Komuniteti Studentor</a>
-            </nav>
-          </div>
-        </footer>
-        
         <dialog id="pdfDialog" class="pdfDialog" aria-labelledby="pdfDialogTitle">
           <div class="dialogHeading">
             <h2 id="pdfDialogTitle">Shikimi i PDF-së</h2>
-            <button type="button" class="iconClose" id="closePdf" aria-label="Mbyll PDF-në">×</button>
+            <button type="button" class="iconClose" id="closePdf" aria-label="Mbyll PDF-në">x</button>
           </div>
           <iframe id="pdfViewer" title="Lexues PDF" loading="lazy"></iframe>
           <p class="dialogNote">Nëse PDF-ja nuk hapet brenda faqes, <a id="openPdfNewTab" href="#" target="_blank"
-              rel="noopener noreferrer">hape në skedë të re ↗</a>.</p>
+              rel="noopener noreferrer">hape në skedë të re</a>.</p>
         </dialog>
         
         <dialog id="uploadDialog" class="uploadDialog" aria-labelledby="uploadDialogTitle">
           <div class="dialogHeading">
             <h2 id="uploadDialogTitle">Ndaj një material PDF</h2>
-            <button type="button" class="iconClose" id="closeUpload" aria-label="Mbyll formularin">×</button>
+            <button type="button" class="iconClose" id="closeUpload" aria-label="Mbyll formularin">x</button>
           </div>
           <form id="uploadForm" class="uploadForm">
             <label for="uploadTitle">Titulli i materialit</label>
@@ -233,8 +215,6 @@
             <textarea id="uploadDescription" maxlength="250" rows="3" placeholder="Çfarë përmban dokumenti?"></textarea>
             <label for="uploadFile">Zgjidh PDF (maksimumi 10 MB)</label>
             <input type="file" id="uploadFile" accept=".pdf,application/pdf" required>
-            <p class="uploadNotice">Kjo është vetëm një provë frontend. Dokumenti shfaqet në këtë sesion të shfletuesit; nuk
-              dërgohet në server dhe humbet kur rifreskohet faqja.</p>
             <p id="uploadMessage" role="status" class="uploadMessage"></p>
             <div class="uploadActions">
               <button type="button" id="cancelUpload" class="actionSecondary">Anulo</button>
@@ -256,8 +236,5 @@
           <p>Ky projekt është i realizuar nga Gerona Mahmuti & Jehona Statovci.</p>
         </div>
       </footer>
-    </main>
-    </nav>
-  </header>
 </body>
 </html>
