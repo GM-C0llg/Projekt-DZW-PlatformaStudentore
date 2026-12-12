@@ -94,9 +94,9 @@ button, .button {
 }
 
 .hero {
-    display: grid;
-    grid-template-columns: 195px 108px minmax(0, 1fr) minmax(370px, 1.1fr);
-    grid-template-rows: 1fr auto;
+    display: flex;
+    flex-wrap: wrap;
+    position: relative;
     column-gap: 14px;
     row-gap: 25px;
     align-items: center;
@@ -105,10 +105,11 @@ button, .button {
 }
 
 #left {
-    grid-column: 1 / 4;
-    grid-row: 1;
-    align-self: end;
-    max-width: 550px;
+    flex: 0 0 100%;
+    order: 1;
+    min-height: 300px;
+    align-self: center;
+    padding: 50px 48% 0 0;
 }
 
 #left h1 {
@@ -132,14 +133,16 @@ button, .button {
 }
 
 #right {
-    grid-column: 4;
-    grid-row: 1 / 3;
-    align-self: center;
+    position: absolute;
+    top: 90px;
+    right: 6%;
+    width: 44%;
     min-width: 0;
 }
 
 .hero > .button {
     display: inline-block;
+    flex: 0 0 auto;
     padding: 12px 13px;
     font-size: 14px;
     font-weight: bold;
@@ -155,13 +158,13 @@ button, .button {
 }
 
 .hero > .button:first-of-type {
-    grid-column: 1;
-    grid-row: 2;
+    order: 2;
+    min-width: 195px;
 }
 
 .hero > .button:last-of-type {
-    grid-column: 2;
-    grid-row: 2;
+    order: 3;
+    min-width: 108px;
     color: #206599;
     background-color: #ffffff;
     border-color: #b7d4eb;
@@ -250,14 +253,16 @@ button, .button {
 }
 
 .kartelat {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    display: flex;
+    flex-wrap: wrap;
     gap: 19px;
     max-width: 1110px;
     margin: 0 auto;
 }
 
 .kartelat > div {
+    flex: 1 1 48%;
+    min-width: 0;
     padding: 30px;
     background-color: #f5faff;
     border: 1px solid #d8e8f6;
@@ -293,32 +298,33 @@ button, .button {
 }
 
 #contactHeader {
-    display: grid;
-    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
-    grid-template-rows: auto 1fr;
-    align-items: start;
-    gap: 0 76px;
+    display: flex;
+    flex-wrap: wrap;
+    position: relative;
+    align-items: flex-start;
+    gap: 0 60px;
     max-width: 1110px;
     margin: 0 auto;
 }
 
 #contactHeader > h2 {
-    grid-column: 1;
-    grid-row: 1;
+    flex: 1 1 38%;
     margin-top: 36px;
 }
 
 #contactHeader > p {
-    grid-column: 1;
-    grid-row: 2;
+    position: absolute;
+    left: 0;
+    top: 135px;
+    width:38%;
+    min-width: 0;
     max-width: 420px;
     color: #58758c;
     font-size: 16px;
 }
 
 #form {
-    grid-column: 2;
-    grid-row: 1 / 3;
+    flex: 1 1 50%;
     min-width: 0;
     padding: 32px;
     background-color: #ffffff;
@@ -397,8 +403,9 @@ button, .button {
 }
 
 .footer {
-    display: grid;
-    grid-template-columns: 1fr auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
     align-items: center;
     gap: 20px;
     padding: 42px 6% 24px;
@@ -430,7 +437,7 @@ button, .button {
 }
 
 #devs {
-    grid-column: 1 / 3;
+    flex: 0 0 100%;
     padding-top: 17px;
     border-top: 1px solid #477399;
 }
@@ -459,16 +466,16 @@ button, .button {
     }
 
     .hero {
-        grid-template-columns: 195px 108px minmax(0, 1fr);
-        grid-template-rows: auto auto auto;
         gap: 19px 14px;
         padding: 60px 6% 70px;
     }
 
     #left {
-        grid-column: 1 / 4;
-        grid-row: 1;
-        align-self: start;
+        flex: 0 0 100%;
+        order: 1;
+        min-height: 0;
+        padding: 0;
+        align-self: flex-start;
         max-width: 600px;
     }
 
@@ -477,18 +484,18 @@ button, .button {
     }
 
     #right {
-        grid-column: 1 / 4;
-        grid-row: 3;
+        position: static;
+        order: 4;
+        flex: 0 0 100%;
+        width: 100%;
     }
 
     .hero > .button:first-of-type {
-        grid-column: 1;
-        grid-row: 2;
+        order: 2;
     }
 
     .hero > .button:last-of-type {
-        grid-column: 2;
-        grid-row: 2;
+        order: 3;
     }
 
     .slider {
@@ -532,13 +539,12 @@ button, .button {
     }
 
     .hero {
-        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
         gap: 13px 12px;
         padding: 48px 6% 56px;
     }
 
     #left {
-        grid-column: 1 / 3;
+        flex: 0 0 100%;
     }
 
     #left h1 {
@@ -551,8 +557,7 @@ button, .button {
     }
 
     #right {
-        grid-column: 1 / 3;
-        grid-row: 3;
+        flex: 0 0 100%;
     }
 
     .hero > .button {
@@ -561,11 +566,13 @@ button, .button {
     }
 
     .hero > .button:first-of-type {
-        grid-column: 1;
+        flex: 1 1 46%;
+        min-width: 0;
     }
 
     .hero > .button:last-of-type {
-        grid-column: 2;
+        flex: 1 1 46%;
+        min-width: 0;
     }
 
     .slider {
@@ -592,12 +599,8 @@ button, .button {
         font-size: 27px;
     }
 
-    .kartelat {
-        grid-template-columns: 1fr;
-    }
-
     .kartelat > div {
-        padding: 22px;
+        flex: 1 1 100%;
     }
 
     .contactForm {
@@ -605,7 +608,13 @@ button, .button {
     }
 
     #contactHeader {
-        display: block;
+        flex-direction: column;
+        align-items: stretch;
+    }
+    #contactHeader > h2, #contactHeader > p, #form {
+        flex: 0 0 auto;
+        width: 100%;
+        max-width: none;
     }
 
     #contactHeader > h2 {
@@ -613,7 +622,8 @@ button, .button {
     }
 
     #contactHeader > p {
-        margin-bottom: 27px;
+        position: static;
+        width: 100%;
     }
 
     #form {
@@ -621,7 +631,8 @@ button, .button {
     }
 
     .footer {
-        grid-template-columns: 1fr;
+        flex-direction: column;
+        align-items: flex-start;
         padding: 35px 6% 23px;
     }
 
@@ -630,7 +641,8 @@ button, .button {
     }
 
     #devs {
-        grid-column: 1;
+        width: 100%;
+        flex: 0 0 auto;
     }
 }
 
@@ -643,8 +655,7 @@ button, .button {
 }
 
 #heroContent{
-    grid-column: 1 / -1;
-    grid-row: 1 / 3;
+    flex: 0 0 100%;
     width: 100%;
     max-width: 760px;
     margin: 0 auto;
@@ -666,18 +677,19 @@ button, .button {
 }
 
 .registerSection{
-    display: grid;
-    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
-    grid-template-rows: auto auto auto 1fr;
-    gap: 22px 60px;
-    align-items: start;
-    padding: 75px 6% 90px;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    align-items: flex-start;
+    gap: 22px;
+    min-height: 1080px;
+    padding: 75px 55% 90px 6%;
     background-color: #f2f9ff;
 }
 
 #registeHeader{
-    grid-column: 1;
-    grid-row: 1;
+    order: 1;
+    width: 100%;
 }
 
 #registeHeader h2{
@@ -694,8 +706,8 @@ button, .button {
 }
 
 .registerInfo{
-    grid-column: 1;
-    grid-row: 2;
+    order: 2;
+    width: 100%;
     padding: 23px 25px;
     background-color: #e4f2ff;
     border: 1px solid #cbdff1;
@@ -715,8 +727,8 @@ button, .button {
 }
 
 #accountLinks{
-    grid-column: 1;
-    grid-row: 3;
+    order: 3;
+    width: 100%;
     display: flex;
     flex-wrap: wrap;
     align-items: center;
@@ -757,8 +769,10 @@ button, .button {
 }
 
 .registerSection #form{
-    grid-column: 2;
-    grid-row: 1 / 5;
+    position: absolute;
+    top: 75px;
+    right: 6%;
+    width: 45%;
     min-width: 0;
     padding: 35px;
     background-color: #ffffff;
@@ -843,13 +857,19 @@ button, .button {
 }
 
 #signupForm fieldset:nth-of-type(3) .formGroup{
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) auto;
-    column-gap: 8px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+}
+
+#signupPassword{
+    flex: 1 1 180px;
+    width: auto;
 }
 
 .registerSection #form fieldset:nth-of-type(3) .formGroup label{
-    grid-column: 1 / -1;
+    flex: 0 0 100%;
 }
 
 #showPassword{
@@ -903,9 +923,9 @@ button, .button {
 }
 
 .registerNotice {
-    grid-column: 1;
-    grid-row: 4;
-    align-self: start;
+    order: 4;
+    width: 100%;
+    align-self: flex-start;
     margin-top: 5px;
     color: #58758c;
     font-size: 14px;
@@ -917,8 +937,7 @@ button, .button {
     }
 
     .registerSection {
-        grid-template-columns: 1fr;
-        grid-template-rows: auto;
+        min-height: 0;
         gap: 20px;
         padding: 55px 6% 70px;
     }
@@ -927,8 +946,7 @@ button, .button {
     .registerInfo,
     #accountLinks,
     .registerSection #form {
-        grid-column: 1;
-        grid-row: auto;
+        width: 100%;
     }
 
     #registeHeader {
@@ -944,12 +962,14 @@ button, .button {
     }
 
     .registerSection #form {
+        position: static;
+        order: 5;
         width: 100%;
         max-width: 710px;
     }
 
     .registerNotice {
-        grid-row: 5;
+        order: 4;
         max-width: 710px;
     }
 }
@@ -997,3 +1017,219 @@ button, .button {
         padding: 0 11px;
     }
 }
+
+
+
+/*Stilizimi i komunitetit studentor (communityhub.html)*/
+.community {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    column-gap: 22px;
+    row-gap: 24px;
+    padding-top: 38px;
+    background-color: #f2f9ff;
+}
+
+.community > #mainhead {
+    flex: 0 0 88%;
+    padding: 29px 34px;
+    background: linear-gradient(110deg, #e8f5ff, #dceefe);
+    border: 1px solid #d1e6f7;
+    border-radius: 13px;
+}
+
+#titleComunity {
+    margin-bottom: 7px;
+    color: #174971;
+    font-size: 32px;
+    line-height: 1.25;
+}
+
+#desc1 {
+    margin-bottom: 0;
+    color: #58758c;
+    font-size: 15px;
+}
+
+.sidebarComunity {
+    flex: 0 0 215px;
+    align-self: flex-start;
+    padding: 23px 18px;
+    background-color: #ffffff;
+    border: 1px solid #d2e3f1;
+    border-radius: 12px;
+}
+
+.sidebarComunity nav ul,
+.sidebarComunity > ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.sidebarComunity nav li {
+    margin-bottom: 5px;
+}
+
+.sidebarComunity nav a {
+    display: block;
+    padding: 10px 11px;
+    color: #315875;
+    border-radius: 7px;
+    font-size: 13px;
+}
+
+.sidebarComunity nav a:hover {
+    color: #175b90;
+    background-color: #eaf5ff;
+}
+
+.sidebarComunity h3 {
+    margin: 24px 0 9px;
+    padding-top: 15px;
+    color: #174971;
+    font-size: 15px;
+    border-top: 1px solid #e0ebf5;
+}
+
+.sidebarComunity > ul li {
+    margin-bottom: 12px;
+    padding-left: 4px;
+    color: #526f88;
+    font-size: 13px;
+    line-height: 1.45;
+}
+
+.sidebarComunity > a {
+    display: inline-block;
+    padding: 10px 13px;
+    color: #17639a;
+    background-color: #eef7ff;
+    border: 1px solid #cbdff1;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.sidebarComunity > a:hover {
+    background-color: #dceeff;
+}
+
+.discussionFeed {
+    flex: 1 1 390px;
+    max-width: 690px;
+    min-width: 0;
+}
+
+.discussionFeed > h2 {
+    margin: 0 0 18px;
+    color: #174971;
+    font-size: 24px;
+}
+
+.dToolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 18px;
+    padding: 18px;
+    background-color: #ffffff;
+    border: 1px solid #d2e3f1;
+    border-radius: 11px;
+}
+
+.dFilters {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 9px 11px;
+}
+
+.dFilters label {
+    color: #315875;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.dFilters select {
+    min-width: 138px;
+    padding: 9px 11px;
+    color: #315875;
+    background-color: #f9fcff;
+    border: 1px solid #c5d9e9;
+    border-radius: 7px;
+    font-size: 13px;
+}
+
+.dFilters select:focus {
+    outline: 2px solid #98c9ef;
+}
+
+.dActions {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+#listView {
+    min-width: 41px;
+    min-height: 39px;
+    color: #206599;
+    background-color: #edf7ff;
+    border: 1px solid #c1dced;
+    border-radius: 7px;
+}
+
+#createPost {
+    padding: 10px 15px;
+    color: #ffffff;
+    background-color: #2878b4;
+    border: 1px solid #2878b4;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+#createPost:hover {
+    background-color: #185888;
+}
+
+.postCard {
+    margin-bottom: 15px;
+    padding: 22px 24px;
+    background-color: #ffffff;
+    border: 1px solid #d2e3f1;
+    border-radius: 12px;
+}
+
+.postCard h3 {
+    margin-bottom: 9px;
+    color: #195c8b;
+    font-size: 18px;
+    line-height: 1.4;
+}
+
+.postCard > p {
+    margin-bottom: 14px;
+    color: #4c6982;
+    font-size: 14px;
+}
+
+.postCard .postInfo {
+    margin-bottom: 0;
+    padding-top: 12px;
+    color: #6a849b;
+    font-size: 12px;
+    border-top: 1px solid #e6eef6;
+}
+
+.community > .footer{
+    flex: 0 0 100%;
+    width: 100%;
+}
+
+/*Vazhdim..*/
