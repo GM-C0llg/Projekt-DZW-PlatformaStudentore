@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Vendpunimi i Profesorit</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
     <header class="header" id="header">
@@ -22,7 +23,7 @@
             </div>
 
             <div id="profile" hidden>
-                <a href="#" id="workspaceLink" aria-label="Profili im">Profili</a>
+                <a href="professorworkspace.html#professorProfile" id="workspaceLink" aria-label="Profili im">Profili</a>
                 <button type="button" id="logOut">Dil</button>
             </div>
         </nav>
@@ -30,9 +31,9 @@
 
     <main class="professorWorkspace">
         <section class="professorInfo" id="overview">
-            <h1>Hapësira e Profesorit</h1>
+            <h1>Vendpunimi i profesorit</h1>
             <p>Mirë se u ktheve! Këtu mund të menaxhosh lëndët dhe ligjëratat, të krijosh kuize dhe ushtrime kontrolluese dhe të shikosh rezultatet e studentëve.</p>
-            <p>Viti akademik 2026/2027 - Semestri 3 (shembull)</p>
+            <p>Viti akademik 2026/2027 - Semestri 3</p>
         </section>
 
         <div class="workspaceLayout">
@@ -40,6 +41,7 @@
                 <h2>Hapësira ime</h2>
                 <nav aria-label="Navigimi i hapësirës së profesorit">
                     <ul>
+                        <li><a href="#professorProfile">Profili im</a></li>
                         <li><a href="#overview">Përmbledhje</a></li>
                         <li><a href="#courses">Lëndët që ligjëroj</a></li>
                         <li><a href="#lectures">Menaxhimi i ligjëratave</a></li>
@@ -54,10 +56,25 @@
                     <li><a href="communityhub.html">Komuniteti Studentor</a></li>
                     <li><a href="digLibrary.html">Libraria Dixhitale</a></li>
                     <li><a href="index.html">Kryefaqja</a></li>
+                    <li id="quickWorkspace" hidden>
+                        <a href="#" id="quickWorkspaceLink">Hapësira ime</a>
+                    </li>
                 </ul>
             </aside>
 
             <div class="professorContent">
+                <section class="professorProfile" id="professorProfile" aria-labelledby="professorProfileTitle">
+                    <h2 id="professorProfileTitle">Profili im</h2>
+                    <div class="professorProfileBody">
+                        <div class="professorAvatar" aria-hidden="true">P</div>
+                        <div class="professorProfileDetails">
+                            <h3 id="professorProfileName">Profesori</h3>
+                            <p><strong>Email: </strong><span id="professorProfileEmail">...</span></p>
+                            <p><strong>Universiteti: </strong><span id="professorProfileUniversity">...</span></p>
+                            <p><strong>Status: </strong><span id="professorProfileStatus">PhD</span></p>
+                        </div>
+                    </div>
+                </section>
                 <section class="professorSummary" aria-labelledby="summaryTitle">
                     <h2 id="summaryTitle">Përmbledhja e aktiviteteve</h2>
                     <div class="summaryCards">
@@ -82,7 +99,7 @@
 
                 <section class="professorCourses" id="courses">
                     <h2>Lëndët që ligjëroj</h2>
-                    <p>Shfaqen vetëm lëndët që universiteti ia ka caktuar profesorit. Lëndët e mëposhtme janë shembuj për demonstrim.</p>
+                    <p>Shfaqen vetëm lëndët që universiteti ia ka caktuar profesorit.</p>
 
                     <div class="courseCards">
                         <article class="courseCard">
@@ -159,12 +176,10 @@
                             <tr><td>Hyrje në Algoritme</td><td>Stacks dhe Queues</td><td>10</td><td>I publikuar</td><td><button type="button">Menaxho</button></td></tr>
                         </tbody>
                     </table>
-                    <p>Butonat për ndryshimin ose heqjen e kuizeve do të funksionalizohen më vonë me JavaScript dhe backend.</p>
                 </section>
 
                 <section class="createQuiz" id="createQuiz">
                     <h2>Krijo kuiz ose ushtrim kontrollues</h2>
-                    <p>Profesori zgjedh lëndën dhe ligjëratën, pastaj përgatit pyetjet për studentët.</p>
                     <form class="quizForm" action="#" method="post">
                         <fieldset>
                             <legend>Të dhënat e kuizit</legend>
@@ -230,7 +245,6 @@
                         <button type="button" id="addQuestion">Shto pyetje</button>
                         <button type="button" id="publishQuiz">Publiko kuizin</button>
                     </form>
-                    <p>Shtimi i pyetjeve dhe publikimi i kuizeve do të funksionalizohen më vonë me JavaScript dhe backend.</p>
                 </section>
 
                 <section class="studentResults" id="results">

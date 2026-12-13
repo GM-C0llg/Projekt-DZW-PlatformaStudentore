@@ -1,4 +1,3 @@
-/*Stilizimi i kryefaqes dhe stilizimi i disa elementeve standarde*/
 * {
     box-sizing: border-box;
 }
@@ -64,7 +63,7 @@ button, .button {
     font-weight: 600;
 }
 
-#navigate > a:hover, #bottomLinks a:hover {
+#navigate > a:hover{
     color: #297fbc;
 }
 
@@ -873,7 +872,10 @@ button, .button {
 }
 
 #showPassword{
-    padding: 0 16px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 16px;
+    padding-right: 16px;
     color: #206599;
     background-color: #eef7ff;
     border: 1px solid #bcd8ed;
@@ -1014,7 +1016,7 @@ button, .button {
     }
 
     #showPassword {
-        padding: 0 11px;
+        padding-top: 10px;
     }
 }
 
@@ -1103,14 +1105,11 @@ button, .button {
 }
 
 .sidebarComunity > a {
-    display: inline-block;
-    padding: 10px 13px;
-    color: #17639a;
-    background-color: #eef7ff;
-    border: 1px solid #cbdff1;
-    border-radius: 7px;
-    font-size: 13px;
-    font-weight: bold;
+  display: block;
+  padding: 9px 11px;
+  color: #315875;
+  font-size: 13px;
+  border-radius: 7px;
 }
 
 .sidebarComunity > a:hover {
@@ -1225,11 +1224,6 @@ button, .button {
     color: #6a849b;
     font-size: 12px;
     border-top: 1px solid #e6eef6;
-}
-
-.community > .footer{
-    flex: 0 0 100%;
-    width: 100%;
 }
 
 .communityGuidelines {
@@ -1563,13 +1557,10 @@ button, .button {
 
 .communityShortcut {
     display: block;
-    margin-top: 16px;
-    padding: 12px;
-    color: #17639a;
-    background-color: #f5faff;
-    border: 1px solid #cbdff1;
-    border-radius: 7px;
+    padding: 9px 11px;
+    color: #315875;
     font-size: 13px;
+    border-radius: 7px;
     font-weight: bold;
 }
 
@@ -1910,17 +1901,6 @@ button, .button {
         font-size: 28px;
     }
 
-    .intoStat {
-        flex: 0 0 auto;
-        min-height: 0;
-        width: 100%;
-        padding: 12px;
-    }
-
-    .intoStat strong {
-        font-size: 27px;
-    }
-
     .searchSection {
         margin-top: 18px;
         margin-bottom: 18px;
@@ -2004,34 +1984,40 @@ button, .button {
 }
 
 .studentInfo,
-.workspaceLayout {
+.workspaceLayout,
+.professorWorkspace .professorInfo,
+.professorWorkspace .workspaceLayout{
     width: 88%;
     max-width: 1180px;
     margin-left: auto;
     margin-right: auto;
 }
 
-.studentInfo {
+.studentInfo,
+.professorWorkspace .professorInfo {
     padding: 32px 38px;
     background: linear-gradient(110deg, #e8f5ff, #dceefe);
     border: 1px solid #d1e6f7;
     border-radius: 13px;
 }
 
-.studentInfo h1 {
+.studentInfo h1,
+.professorInfo h1{
     margin-bottom: 10px;
     color: #174971;
     font-size: 34px;
     line-height: 1.25;
 }
 
-.studentInfo p {
+.studentInfo p,
+.professorInfo p{
     margin-bottom: 9px;
     color: #55718b;
     font-size: 15px;
 }
 
-.studentInfo p:last-child {
+.studentInfo p:last-child,
+.professorInfo p:last-child {
     margin-bottom: 0;
     font-size: 14px;
 }
@@ -2044,7 +2030,8 @@ button, .button {
     margin-bottom: 76px;
 }
 
-.studentSidebar {
+.studentSidebar,
+.professorSidebar {
     flex: 0 0 225px;
     padding: 24px 18px;
     background-color: #ffffff;
@@ -2052,13 +2039,15 @@ button, .button {
     border-radius: 12px;
 }
 
-.studentSidebar h2 {
+.studentSidebar h2,
+.professorSidebar h2 {
     margin-bottom: 15px;
     color: #174971;
     font-size: 19px;
 }
 
-.studentSidebar h3 {
+.studentSidebar h3,
+.professorSidebar h3 {
     margin: 24px 0 12px;
     padding-top: 15px;
     color: #174971;
@@ -2066,17 +2055,20 @@ button, .button {
     border-top: 1px solid #e0ebf5;
 }
 
-.studentSidebar ul {
+.studentSidebar ul,
+.professorSidebar ul {
     margin: 0;
     padding: 0;
     list-style: none;
 }
 
-.studentSidebar li {
+.studentSidebar li,
+.professorSidebar li {
     margin-bottom: 5px;
 }
 
-.studentSidebar li a {
+.studentSidebar li a,
+.professorSidebar li a{
     display: block;
     padding: 9px 11px;
     color: #315875;
@@ -2084,17 +2076,20 @@ button, .button {
     border-radius: 7px;
 }
 
-.studentSidebar li a:hover {
+.studentSidebar li a:hover,
+.professorSidebar li a:hover{
     color: #175b90;
     background-color: #eaf5ff;
 }
 
-.studentContent {
+.studentContent,
+.professorContent {
     flex: 1 1 0;
     min-width: 0;
 }
 
-.studentContent>section {
+.studentContent>section,
+.professorContent > section{
     margin-bottom: 22px;
     padding: 25px 26px;
     background-color: #ffffff;
@@ -2102,18 +2097,21 @@ button, .button {
     border-radius: 12px;
 }
 
-.studentContent>section:last-child {
+.studentContent>section:last-child,
+.professorContent > section:last-child{
     margin-bottom: 0;
 }
 
-.studentContent h2 {
+.studentContent h2,
+.professorContent h2 {
     margin-bottom: 12px;
     color: #174971;
     font-size: 23px;
     line-height: 1.3;
 }
 
-.studentContent>section>p {
+.studentContent>section>p,
+.professorContent > section > p{
     margin-bottom: 20px;
     color: #58758c;
     font-size: 14px;
@@ -2135,7 +2133,8 @@ button, .button {
     border-radius: 10px;
 }
 
-.summaryCard h3 {
+.summaryCard h3,
+.professorWorkspace .summaryCard h3 {
     margin-bottom: 14px;
     color: #315875;
     font-size: 14px;
@@ -2192,7 +2191,8 @@ button, .button {
     background-color: #185888;
 }
 
-.courseLectures>h3 {
+.courseLectures>h3,
+.professorLectures > h3{
     margin: 28px 0 13px;
     padding-left: 12px;
     color: #195c8b;
@@ -2245,6 +2245,77 @@ button, .button {
     padding: 7px 10px;
     white-space: nowrap;
     font-size: 12px;
+}
+
+.studentWorkspace input[type='file']::file-selector-button{
+    padding: 9px 15px;
+    margin-right: 14px;
+    color: #ffffff;
+    background-color: #2878b4;
+    border: 1px solid #2878b4;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.studentWorkspace input[type='file']::file-selector-button:hover{
+    background-color: #185888;
+    border-color: #185888;
+}
+
+.studentProfile{
+    padding: 25px;
+    background-color: #ffffff;
+    border: 1px solid #d2e3f1;
+    border-radius: 12px;
+}
+.studentProfileBody,
+.professorProfileBody{
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+.studentAvatar,
+.professorAvatar{
+    display: flex;
+    flex: 0 0 76px;
+    width: 76px;
+    height: 76px;
+    justify-content: center;
+    align-items: center;
+    background-color: #e3f2ff;
+    border: 1px solid #c5dff2;
+    border-radius: 50%;
+    color: #174971;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.studentProfileDetails,
+.professorProfileDetails{
+    min-width: 0;
+}
+
+.studentProfileDetails h3,
+.professorProfileDetails h3{
+    margin-bottom: 8px;
+    color: #195c8b;
+    font-size: 19px;
+}
+
+.studentProfileDetails p,
+.professorProfileDetails p{
+    margin-bottom: 5px;
+    color: #58758c;
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+.studentProfileDetails strong,
+.professorProfileDetails strong{
+    color: #315875;
 }
 
 .notesForm {
@@ -2318,21 +2389,42 @@ button, .button {
     width: 100%;
 }
 
+#workspaceLink{
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 38px;
+    height: 38px;
+    color: #174971;
+    background-color: #eef7ff;
+    border: 1px solid #c1dced;
+    border-radius: 7px;
+    font-size: 19px;
+}
+
+#workspaceLink:hover{
+    background-color: #dceeff;
+}
+
 @media (max-width: 900px) {
     .studentWorkspace {
         padding-top: 36px;
     }
 
     .studentInfo,
-    .workspaceLayout {
+    .workspaceLayout,
+    .professorWorkspace .professorInfo,
+    .professorWorkspace .workspaceLayout {
         width: 90%;
     }
 
-    .studentInfo {
+    .studentInfo,
+    .professorWorkspace .professorInfo {
         padding: 28px;
     }
 
-    .studentInfo h1 {
+    .studentInfo h1,
+    .professorInfo h1 {
         font-size: 30px;
     }
 
@@ -2344,18 +2436,22 @@ button, .button {
     }
 
     .studentSidebar,
-    .studentContent {
+    .studentContent,
+    .professorSidebar,
+    .professorContent {
         width: 100%;
         flex: 0 0 auto;
     }
 
-    .studentSidebar nav ul {
+    .studentSidebar nav ul,
+    .professorSidebar ul {
         display: flex;
         flex-wrap: wrap;
         gap: 5px 10px;
     }
 
-    .studentSidebar nav li {
+    .studentSidebar nav li,
+    .professorSidebar li {
         margin-bottom: 0;
     }
 
@@ -2369,7 +2465,8 @@ button, .button {
         gap: 6px 10px;
     }
 
-    .studentContent>section {
+    .studentContent>section,
+    .professorContent > section {
         padding: 23px;
     }
 }
@@ -2384,27 +2481,33 @@ button, .button {
         width: 90%;
     }
 
-    .studentInfo {
+    .studentInfo,
+    .professorWorkspace .professorInfo {
         padding: 23px 20px;
     }
 
-    .studentInfo h1 {
+    .studentInfo h1,
+    .professorInfo h1 {
         font-size: 27px;
     }
 
-    .studentInfo p {
+    .studentInfo p,
+    .professorInfo p {
         font-size: 14px;
     }
 
-    .studentSidebar {
+    .studentSidebar,
+    .professorSidebar {
         padding: 20px 17px;
     }
 
-    .studentContent>section {
+    .studentContent>section,
+    .professorContent > section {
         padding: 20px 17px;
     }
 
-    .studentContent h2 {
+    .studentContent h2,
+    .professorContent h2 {
         font-size: 21px;
     }
 
@@ -2447,5 +2550,256 @@ button, .button {
     .notesForm .field {
         flex: 0 0 100%;
     }
+
+    .studentProfileBody,
+    .professorProfileBody{
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 13px;
+    }
+
+    .studentAvatar,
+    .professorAvatar{
+        flex-basis: 66px;
+        width: 66px;
+        height: 66px;
+        font-size: 27px;
+    }
 }
 
+/*Stilizimi i vendpunimit te profesorit*/
+.professorWorkspace {
+    padding: 48px 0 76px;
+    background-color: #f2f9ff;
+}
+
+.professorWorkspace .workspaceLayout {
+    display: flex;
+    align-items: flex-start;
+    gap: 22px;
+    margin-top: 28px;
+}
+
+.professorWorkspace .lectureTable,
+.professorWorkspace .examTable,
+.professorWorkspace .resultsTable {
+    display: table;
+    width: 100%;
+    max-width: none;
+    table-layout: fixed;
+    margin-bottom: 18px;
+    border-collapse: collapse;
+    font-size: 13px;
+}
+
+.professorWorkspace .lectureTable th:first-child{
+    width: 14%;
+}
+.professorWorkspace .lectureTable th:nth-child(2){
+    width: 28%;
+}
+.professorWorkspace .lectureTable th:nth-child(3){
+    width: 36%;
+}
+.professorWorkspace .lectureTable th:last-child{
+    width: 22%;
+}
+
+.professorWorkspace .lectureTable th,
+.professorWorkspace .lectureTable td,
+.professorWorkspace .examTable th,
+.professorWorkspace .examTable td,
+.professorWorkspace .resultsTable th,
+.professorWorkspace .resultsTable td {
+    white-space: normal;
+    overflow-wrap: anywhere;
+}
+
+.professorWorkspace .lectureTable th,
+.professorWorkspace .examTable th,
+.professorWorkspace .resultsTable th {
+    color: #174971;
+    background-color: #e8f4ff;
+    font-weight: bold;
+}
+
+.professorWorkspace .lectureTable tbody tr:nth-child(even),
+.professorWorkspace .examTable tbody tr:nth-child(even),
+.professorWorkspace .resultsTable tbody tr:nth-child(even) {
+    background-color: #f7fbff;
+}
+
+.professorWorkspace .lectureTable td,
+.professorWorkspace .examTable td,
+.professorWorkspace .resultsTable td {
+    color: #4c6982;
+}
+
+.professorWorkspace .professorLectures,
+.professorWorkspace .professorAssessments,
+.professorWorkspace .studentResults {
+    overflow-x: auto;
+}
+
+.professorWorkspace .examTable button,
+.professorWorkspace #addQuestion,
+.professorWorkspace #publishQuiz {
+    padding: 10px 15px;
+    color: #ffffff;
+    background-color: #2878b4;
+    border: 1px solid #2878b4;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.professorWorkspace .examTable button:hover,
+.professorWorkspace #addQuestion:hover,
+.professorWorkspace #publishQuiz:hover {
+    background-color: #185888;
+}
+
+.professorWorkspace .quizForm {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 16px;
+}
+
+.professorWorkspace .quizForm fieldset {
+    flex: 0 0 100%;
+    width: 100%;
+    min-width: 0;
+    margin: 0;
+    padding: 20px;
+    border: 1px solid #d8e8f6;
+    border-radius: 10px;
+}
+
+.professorWorkspace .quizForm > button{
+    flex: 0 0 auto;
+    align-self: flex-start;
+    width: auto;
+    min-height: 42px;
+}
+.professorWorkspace .quizForm legend {
+    padding: 0 8px;
+    color: #174971;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.professorWorkspace .quizForm .field {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+.professorWorkspace .quizForm label {
+    margin-bottom: 6px;
+    color: #315875;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.professorWorkspace .quizForm input,
+.professorWorkspace .quizForm select,
+.professorWorkspace .quizForm textarea {
+    width: 100%;
+    min-width: 0;
+    padding: 11px 12px;
+    color: #25445f;
+    background-color: #fbfdff;
+    border: 1px solid #c5d9e9;
+    border-radius: 7px;
+}
+
+.professorWorkspace .quizForm textarea {
+    resize: vertical;
+}
+
+.professorWorkspace .quizForm input:focus,
+.professorWorkspace .quizForm select:focus,
+.professorWorkspace .quizForm textarea:focus {
+    border-color: #3788c5;
+    outline-color: #3788c5;
+}
+.professorWorkspace #addQuestion {
+    background-color: #eef7ff;
+    color: #206599;
+    border-color: #bcd8ed;
+}
+
+.professorWorkspace #addQuestion:hover {
+    background-color: #dcefff;
+}
+
+.professorWorkspace .resultsTable th,
+.professorWorkspace .resultsTable td{
+    padding: 12px 13px;
+    text-align: left;
+    vertical-align: middle;
+    border: 1px solid #d8e8f6;
+    overflow-wrap: break-word;
+}
+
+@media (max-width: 900px) {
+    .professorWorkspace {
+        padding: 36px 0 55px;
+    }
+
+    .professorWorkspace .workspaceLayout {
+        flex-direction: column;
+        gap: 20px;
+        margin-top: 22px;
+    }
+}
+
+@media (max-width: 600px) {
+    .professorWorkspace .professorLectures,
+    .professorWorkspace .professorAssessments,
+    .professorWorkspace .studentResults{
+        overflow-x: auto;
+    }
+
+    .professorWorkspace .lectureTable,
+    .professorWorkspace .examTable,
+    .professorWorkspace .resultsTable{
+        display: table;
+        width: 100%;
+        max-width: none;
+        table-layout: fixed;
+        white-space: normal;
+        min-width: 500px;
+    }
+
+    .professorWorkspace .lectureTable th,
+    .professorWorkspace .lectureTable td,
+    .professorWorkspace .examTable th,
+    .professorWorkspace .examTable td,
+    .professorWorkspace .resultsTable th,
+    .professorWorkspace .resultsTable td {
+        padding: 8px;
+        font-size: 12px;
+    }
+
+    .professorWorkspace .lectureTable a,
+    .professorWorkspace .examTable button {
+        white-space: normal;
+        padding: 7px 8px;
+        font-size: 11px;
+    }
+
+    .professorWorkspace {
+        padding: 24px 0 45px;
+    }
+
+    .professorWorkspace .quizForm fieldset {
+        flex: 0 0 100%;
+        padding: 15px;
+    }
+
+    .professorWorkspace .resultsTable{
+        min-width: 560px;
+    }
+}

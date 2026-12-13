@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Vendpunimi i Studentit</title>
+  <link rel="stylesheet" type="text/css" href="css/style.css">
 </head>
 <body>
   <header class="header" id="header">
@@ -21,16 +22,16 @@
             </div>
 
             <div id="profile" hidden>
-                <a href="#" id="workspaceLink" aria-label="myProfile">&#128100;</a>
+                <a href="studentworkspace.html#studentProfile" id="workspaceLink" aria-label="myProfile">&#128100;</a>
                 <button type="button" id="logOut">Dil</button>
             </div>
         </nav>
   </header>
       <main class="studentWorkspace">
         <section class="studentInfo" id="overview">
-            <h1>Hapësira e Studentit</h1>
+            <h1>Vendpunimi i studentit</h1>
             <p>Mirë se u ktheve! Këtu mund t'i shikosh lëndët, ligjëratat, kuizet, ushtrimet kontrolluese dhe shënimet e tua.</p>
-            <p>Viti akademik 2026/2027 - Semestri 3 (shembull)</p>
+            <p>Viti akademik 2026/2027 - Semestri 3</p>
         </section>
 
         <div class="workspaceLayout">
@@ -52,10 +53,25 @@
                     <li><a href="communityhub.html">Komuniteti Studentor</a></li>
                     <li><a href="digLibrary.html">Libraria Dixhitale</a></li>
                     <li><a href="index.html">Kryefaqja</a></li>
+                    <li id="quickWorkspace" hidden>
+                        <a href="#" id="quickWorkspaceLink">Hapësira ime</a>
+                    </li>
                 </ul>
             </aside>
 
             <div class="studentContent">
+                <section class="studentProfile" id="studentProfile" aria-labelledby="studentProfileTitle">
+                    <h2 id="studentProfileTitle">Profili im</h2>
+                   <div class="studentProfileBody">
+                    <div class="studentAvatar" aria-hidden="true">S</div>
+                    <div class="studentProfileDetails">
+                        <h3 id="studentProfileName">Studenti</h3>
+                        <p><strong>Email: </strong> <span id="studentProfileEmail">...</span></p>
+                        <p><strong>Universiteti: </strong><span id="studentProfileUniversity">...</span></p>
+                        <p><strong>Niveli i studimeve: </strong><span id="studentProfileLevel">...</span></p>
+                    </div>
+                   </div>
+                </section>
                 <section class="studentSummary" aria-labelledby="summaryTitle">
                     <h2 id="summaryTitle">Përmbledhja e studimeve</h2>
                     <div class="summaryCards">
@@ -116,9 +132,8 @@
                     </div>
                 </section>
 
-                                <section class="courseLectures" id="lectures">
+                <section class="courseLectures" id="lectures">
                     <h2>Ligjëratat dhe materialet</h2>
-                    <p>Këto janë disa ligjërata dhe ushtrime shembull. Më vonë do të shfaqen sipas lëndëve të studentit.</p>
 
                     <h3 id="cs2">Shkenca Kompjuterike 2</h3>
                     <table class="lectureTable">
@@ -150,10 +165,10 @@
                             </tr>
                         </thead>
                         <tbody>
-                            <tr><td>1</td><td>Logjika propozicionale</td><td>Kuiz i disponueshëm</td><td><a href="#exams">Shiko ushtrimin</a></td></tr>
-                            <tr><td>2</td><td>Bashkësitë</td><td>Nuk është publikuar</td><td>Pa ushtrim</td></tr>
-                            <tr><td>3</td><td>Relacionet dhe funksionet</td><td>Nuk është publikuar</td><td>Pa ushtrim</td></tr>
-                            <tr><td>4</td><td>Grafet</td><td>Nuk është publikuar</td><td>Pa ushtrim</td></tr>
+                            <tr><td>1</td><td>Induksioni Matematik</td><td>Kuiz i disponueshëm</td><td><a href="#exams">Shiko ushtrimin</a></td></tr>
+                            <tr><td>2</td><td>Kombinatorika</td><td>Nuk është publikuar</td><td>Pa ushtrim</td></tr>
+                            <tr><td>3</td><td>Kongruenca</td><td>Nuk është publikuar</td><td>Pa ushtrim</td></tr>
+                            <tr><td>4</td><td>Kriptografia</td><td>Nuk është publikuar</td><td>Pa ushtrim</td></tr>
                         </tbody>
                     </table>
 
@@ -171,7 +186,7 @@
                             <tr><td>1</td><td>Hyrje në algoritme</td><td>Nuk është publikuar</td><td>Pa ushtrim</td></tr>
                             <tr><td>2</td><td>Kompleksiteti kohor</td><td>Nuk është publikuar</td><td>Pa ushtrim</td></tr>
                             <tr><td>3</td><td>Stacks dhe Queues</td><td>Ushtrim kontrollues i disponueshëm</td><td><a href="#exams">Shiko ushtrimin</a></td></tr>
-                            <tr><td>4</td><td>Listat e lidhura</td><td>Nuk është publikuar</td><td>Pa ushtrim</td></tr>
+                            <tr><td>4</td><td>Linked Lists</td><td>Nuk është publikuar</td><td>Pa ushtrim</td></tr>
                         </tbody>
                     </table>
 
@@ -205,7 +220,7 @@
                         </thead>
                         <tbody>
                             <tr><td>1</td><td>Entitetet dhe atributet</td><td>Nuk është publikuar</td><td>Pa ushtrim</td></tr>
-                            <tr><td>2</td><td>Çelësat primarë dhe të huaj</td><td>Ushtrim kontrollues i disponueshëm</td><td><a href="#exams">Shiko ushtrimin</a></td></tr>
+                            <tr><td>2</td><td>Modeli Konceptual</td><td>Ushtrim kontrollues i disponueshëm</td><td><a href="#exams">Shiko ushtrimin</a></td></tr>
                             <tr><td>3</td><td>Relacionet dhe diagramet ERD</td><td>Nuk është publikuar</td><td>Pa ushtrim</td></tr>
                         </tbody>
                     </table>
@@ -216,15 +231,15 @@
                             <tr>
                                 <th scope="col">Ligjërata</th>
                                 <th scope="col">Tema</th>
-                                <th scope="col">Kuiz / Ushtrim kontrollues</th>
+                                <th scope="col">Kuiz  Ushtrim kontrollues</th>
                                 <th scope="col">Veprimi</th>
                             </tr>
                         </thead>
                         <tbody>
                             <tr><td>1</td><td>Struktura HTML</td><td>Nuk është publikuar</td><td>Pa ushtrim</td></tr>
-                            <tr><td>2</td><td>Formularët HTML</td><td>Kuiz i disponueshëm</td><td><a href="#exams">Shiko ushtrimin</a></td></tr>
+                            <tr><td>2</td><td>Tables dhe Forms në HTML</td><td>Kuiz i disponueshëm</td><td><a href="#exams">Shiko ushtrimin</a></td></tr>
                             <tr><td>3</td><td>CSS dhe Flexbox</td><td>Nuk është publikuar</td><td>Pa ushtrim</td></tr>
-                            <tr><td>4</td><td>JavaScript bazik</td><td>Nuk është publikuar</td><td>Pa ushtrim</td></tr>
+                            <tr><td>4</td><td>Hyrje në Javascript</td><td>Nuk është publikuar</td><td>Pa ushtrim</td></tr>
                         </tbody>
                     </table>
                 </section>
@@ -232,7 +247,6 @@
                 
                 <section class="practiceExams" id="exams">
                     <h2>Kuize dhe ushtrime kontrolluese</h2>
-                    <p>Këto aktivitete përgatiten nga profesorët për vetëvlerësim dhe nuk ndikojnë në notën përfundimtare.</p>
                     <table class="examTable">
                         <thead>
                             <tr>
@@ -287,8 +301,6 @@
                             </tr>
                         </tbody>
                     </table>
-                    <p>Butonat për fillimin e kuizeve, dorëzimin e përgjigjeve dhe shfaqjen e rezultateve do të shtohen me JavaScript.
-                    </p>
                 </section>
                 
                 <section class="studentNotes" id="notes">
@@ -320,12 +332,10 @@
                         </div>
                         <button type="button" id="saveNote">Ruaj shënimin</button>
                     </form>
-                    <p>Ruajtja e shënimeve do të funksionalizohet më vonë me JavaScript dhe backend.</p>
                 </section>
                 
                 <section class="studentProgress" id="progress">
                     <h2>Progresi im</h2>
-                    <p>Këtu studenti do t'i shohë rezultatet e kuizeve dhe ushtrimeve kontrolluese, si dhe pikët e fituara.</p>
                     <table class="progressTable">
                         <thead>
                             <tr>
@@ -375,6 +385,8 @@
                         </tbody>
                     </table>
                 </section>
+                </div>
+                </div>
                 
                 <footer class="footer" id="footer">
                     <div id="bottomLogo">
