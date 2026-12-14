@@ -77,7 +77,7 @@
               <option value="algo">Hyrje në Algoritme</option>
               <option value="design">Dizajni dhe Zhvillim i Webit</option>
               <option value="net">Rrejta Kompjuterike dhe Komunikimi</option>
-              <option value="database">Sistemi i Bazës së të Dhënave</option>
+              <option value="database">Sistemet e Bazës së të Dhënave</option>
               <option value="math">Struktura Diskrete</option>
             </select>
           </div>
@@ -88,6 +88,8 @@
             </button>
 
             <button type="button" id="createPost">+ Krijo postim</button>
+            <p id="postCount" role="status"></p>
+            <p id="noPosts" hidden>Nuk u gjet asnjë diskutim.</p>
           </div>
         </div>
         <article class="postCard">
@@ -149,5 +151,34 @@
     </main>
     <script src="js/common.js"></script>
 
+    <dialog id="postDialog" aria-labelledby="postDialogTitlr">
+      <h2 id="postDialogTitle">Krijo postim</h2>
+      <p>Posto një pyetje apo temë për të diskutuar me të tjerët.</p>
+      <form id="postForm" action="" method="">
+        <p><label for="postTitle">Titulli</label>
+        <input id="postTitle" type="text" maxlength="120" required>
+        </p>
+
+        <p>
+          <label for="postCourse">Lënda</label>
+          <select id="postCourser" required>
+            <option value="">Zgjidh lëndën</option>
+            <option value="cs2">Shkenca Kompjuterike 2</option>
+            <option value="algo">Hyrje në Algoritme</option>
+            <option value="design">Dizajni dhe Zhvillimi i Webit</option>
+            <option value="net">Rrjeta Kompjuterike dhe Komunikimi</option>
+            <option value="database">Sistemet e Bazës së të Dhënave</option>
+            <option value="math">Struktura Diskrete</option>
+          </select>
+        </p>
+
+        <p>
+          <label for="postText">Përmbajtja</label>
+          <textarea id="postText" rows="5" maxlength="1500" required></textarea>
+        </p>
+        <button type="submit">Publiko</button>
+        <button type="button" id="cancelPost">Anulo</button>
+      </form>
+    </dialog>
   </body>
 </html>

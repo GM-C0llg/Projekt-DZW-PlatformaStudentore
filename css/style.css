@@ -2803,3 +2803,303 @@ button, .button {
         min-width: 560px;
     }
 }
+
+
+/*Per komunitetin studentor*/
+#postCount{
+    margin: 0 0 15px;
+    color: #58758c;
+    font-size: 13px;
+}
+
+#noPosts{
+    padding: 25px;
+    text-align: center;
+    background-color: white;
+    border: 1px solid #d2e3f1;
+    border-radius: 12px;
+    color: #58758c;
+}
+
+#postDialog{
+    box-sizing: border-box;
+    overflow-y: auto;
+    width: 90%;
+    max-width: 500px;
+    max-height: 90vh;
+    padding: 25px;
+    background-color: white;
+    border: 1px solid #d2e3f1;
+    border-radius: 12px;
+    color: #25445f;
+    box-shadow: 0 15px 50px rgba(27, 77, 177, 0.17);
+}
+
+#postDialog::backdrop{
+    background-color: rgba(19, 44, 68, 0.55);
+}
+
+#postDialog h2{
+    margin-bottom: 10px;
+    color: #174971;
+}
+
+#postDialog  > p{
+    color: #58758c;
+    font-size: 14px;
+}
+
+#postForm{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#postForm p{
+    margin: 0;
+}
+
+#postForm label{
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+#postForm input,
+#postForm select,
+#postForm textarea{
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #c5d9e9;
+    background-color: #f9fcff;
+    color: #25445f;
+}
+
+#postForm button,
+.postCard > button{
+    padding: 10px 15px;
+    border: 1px solid #2878b4;
+    border-radius: 7px;
+    background-color: #2878b4;
+    color: white;
+    cursor: pointer;    
+}
+
+#cancelPost{
+    background-color: #edf7ff !important;
+    color: #206599 !important;
+}
+
+#postForm button:hover,
+.postCard > button:hover{
+    opacity: 0.85;
+}
+
+.postCard .postComment{
+    margin-top: 12px;
+    padding: 10px;
+    background-color: #edf7ff;
+    border-radius: 7px;
+    color: #315875;
+    font-size: 13px;
+}
+
+@media(max-width: 600px){
+    #postDialog{
+        width: 95%;
+        padding: 15px;
+    }
+
+    #postDialog h2{
+        font-size: 20px;
+    }
+
+    #postForm input,
+    #postForm select,
+    #postForm textarea{
+        box-sizing: border-box;
+    }
+}
+
+/*Vendpunimi i studentit - shenënimet e ruajtura dhe nderveprimi*/
+.studentNotes > h3{
+    margin: 24px 0 12px;
+    color: #174971;
+    font-size: 18px;
+}
+
+#savedNotes{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    color: #58758c;
+    font-size: 14px;
+}
+
+#savedNotes .noteCard{
+    min-width: 0;
+    padding: 18px;
+    background-color: #f5faff;
+    border: 1px solid #d8e8f6;
+    border-radius: 10xp;
+}
+
+#savedNotes .noteCard h3{
+    margin-bottom: 8px;
+    color: #195c8b;
+    font-size: 16px;
+}
+
+#savedNotes .noteCard p{
+    margin-bottom: 8px;
+    color: #4c6982;
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+#savedNotes .noteCard a{
+    display: inline-block;
+    margin: 8px 12px 0 0;
+    color: #206599;
+    font-weight: bold;
+}
+
+#quizPanel{
+    margin-top: 20px;
+    padding: 20px;
+    background-color: #f5faff;
+    border: 1px solid #d8e8f6;
+    border-radius: 10px;
+}
+
+#quizPanel h3{
+    margin-bottom: 12px;
+    color: #174971;
+    font-size: 18px;
+}
+
+#quizPanel label{
+    padding: 10px 12px;
+    margin-bottom: 8px;
+    background-color: white;
+    border: 1px solid #d2e3f1;
+    border-radius: 7px;
+    color: #315875;
+    cursor: pointer;
+}
+
+#quizPanel label:hover{
+    background-color: #eaf5ff;
+}
+
+#quizPanel input[type="radio"]{
+    margin-right: 8px;
+}
+#quizPanel button,
+#savedNotes .noteCard button,
+.studentWorkspace .examTable button{
+    padding: 9px 14px;
+    margin: 8px 8px 0 0;
+    background-color: #2878b4;
+    color: #ffffff;
+    border: 1px solid #2878b4;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#quizPanel button:hover,
+#savedNotes .noteCard button:hover,
+.studentWorkspace .examTable button:hover{
+    background-color: #185888;
+}
+
+#quizPanel button[type="button"],
+#savedNotes .noteCard button{
+    background-color: #eef7ff;
+    color: #206599;
+    border-color: #bcd8ed;
+}
+
+#quizPanel button[type="button"]:hover,
+#savedNotes .noteCard button:hover{
+    background-color: #dcefff;
+}
+
+@media(max-width: 600px){
+    #quizPanel,
+    #savedNotes .noteCard{
+        padding: 15px;
+    }
+}
+
+/*Vendpunimi i profesorit - extra*/
+.professorWorkspace #questionList{
+    flex: 0 0 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 16px 18px 16px 38px;
+    background-color: #f5faff;
+    border: 1px solid #d8e8f6;
+    border-radius: 10px;
+    color: #315875;
+}
+
+.professorWorkspace #questionList:empty{
+    display: none;
+}
+
+.professorWorkspace #questionList li{
+    padding: 8px 0;
+    overflow-wrap: anywhere;
+}
+
+.professorWorkspace #questionList li{
+    padding: 8px 0;
+    overflow-wrap: anywhere;
+}
+
+.professorWorkspace #questionList button{
+    margin-left: 10px;
+    padding: 6px 10px;
+    background-color: #eef7ff;
+    color: #206599;
+    border: 1px solid #bcd8ed;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.professorWorkspace #questionList button:hover{
+    background-color: #dcefff;
+}
+
+.professorWorkspace #quizBuilderStatus{
+    flex: 0 0 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 12px 14px;
+    background-color: #f5faff;
+    border-left: 3px solid #2878b4;
+    color: #315875;
+    border-radius: 5px;
+    overflow-wrap: anywhere;
+}
+
+.professorWorkspace #quizBuilderStatus:empty{
+    display: none;
+}
+
+@media (max-width: 600px){
+    .professorWorkspace #questionList{
+        padding: 12px 12px 12px 30px;
+    }
+
+    .professorWorkspace #questionList button{
+        margin-top: 8px;
+        margin-left: 0;
+    }
+}

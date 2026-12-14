@@ -48,16 +48,22 @@ if (loginForm && emailInput && passInput && message) {
     });
 }
 
-if (studentBtn) {
-    studentBtn.addEventListener("click", function (event) {
+if(studentBtn){
+    studentBtn.addEventListener("click", function (event){
         event.preventDefault();
-        loginUser("student");
+
+        emailInput.value = "student@demo.edu";
+        passInput.value = "Student123!";
+        message.textContent = "Kliko Hyre per te vazhduar.";
     });
 }
 
-if (professorBtn) {
-    professorBtn.addEventListener("click", function (event) {
+if(professorBtn){
+    professorBtn.addEventListener("click", function (event){
         event.preventDefault();
-        loginUser("professor");
+
+        emailInput.value = "professor@demo.edu";
+        passInput.value = "Professor123!";
+        message.textContent = "Kliko Hyre per te vazhduar.";
     });
 }
